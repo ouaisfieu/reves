@@ -1,0 +1,32 @@
+- titre: Je découvre
+  duree: 25 min
+  pour: Vous n'avez jamais rien lu de sérieux sur les rêves, et vous voulez l'essentiel.
+  etapes: [quest-ce-quun-reve, architecture-du-sommeil, contenu, theories, questions-ouvertes]
+- titre: J'ai des cauchemars
+  duree: 15 min
+  pour: Comprendre, puis agir. Commencez par l'article, l'atelier vient ensuite.
+  etapes: [cauchemars, traiter-les-cauchemars, emotions, paralysie-du-sommeil]
+- titre: Je veux me souvenir de mes rêves
+  duree: 15 min
+  pour: Ce qui aide vraiment, et ce que l'on peut faire du carnet une fois rempli.
+  etapes: [se-souvenir, travailler-avec-ses-reves, continuite, reves-typiques]
+- titre: Le rêve lucide, sans les promesses
+  duree: 25 min
+  pour: Ce qui est démontré, comment essayer, à quel prix.
+  etapes: [reve-lucide, induire-un-reve-lucide, dialoguer-avec-un-dormeur, temps-sens-couleurs]
+- titre: Les rêves ont-ils un sens ?
+  duree: 30 min
+  pour: De la tablette d'argile au divan, et après.
+  etapes: [cles-des-songes, grece-rome, freud, jung, continuite, travailler-avec-ses-reves]
+- titre: Dans le cerveau
+  duree: 30 min
+  pour: Les expériences, les régions, les querelles.
+  etapes: [sommeil-paradoxal, rever-hors-du-sommeil-paradoxal, ou-nait-le-reve, hobson-solms, memoire, decoder-les-reves]
+- titre: Le tour du monde
+  duree: 35 min
+  pour: Dix manières de prendre un rêve au sérieux.
+  etapes: [mots-du-reve, mesopotamie-egypte, monotheismes, inde-tibet-chine, peuples-autochtones, europe-moyen-age-xixe]
+- titre: L'esprit critique
+  duree: 30 min
+  pour: Quatre belles histoires démontées avec soin, et la méthode pour le faire soi-même.
+  etapes: [probleme-du-recit, methodes, decouvertes-en-reve, telepathie-premonition, endormissement]

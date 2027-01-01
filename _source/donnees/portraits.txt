@@ -1,0 +1,37 @@
+Artémidore de Daldis | IIe siècle | Interprète de rêves | A parcouru la Méditerranée pour recueillir des songes et leurs suites. Son principe, savoir qui rêve avant d'interpréter, a mieux vieilli que ses prédictions. | grece-rome
+Aristote | 384-322 av. J.-C. | Philosophe | Refuse l'origine divine des rêves, décrit la lucidité en passant, explique la prémonition par le nombre. | grece-rome
+Zhuangzi | IVe siècle av. J.-C. | Philosophe | Un papillon, quelques lignes, vingt-trois siècles de commentaires. | inde-tibet-chine
+Myōe | 1173-1232 | Moine japonais | A tenu le journal de ses rêves pendant près de quarante ans. | inde-tibet-chine
+Alfred Maury | 1817-1892 | Érudit | S'est fait réveiller, chatouiller et parfumer pour la science. A nommé les images hypnagogiques. | europe-moyen-age-xixe
+Léon d'Hervey de Saint-Denys | 1822-1892 | Sinologue | Premier grand praticien moderne du rêve lucide, auteur d'expériences de conditionnement par les odeurs. | europe-moyen-age-xixe
+Sigmund Freud | 1856-1939 | Médecin, fondateur de la psychanalyse | A fait du rêve une question sur soi. Son système ne tient plus, son déplacement a duré. | freud
+Mary Whiton Calkins | 1863-1930 | Psychologue | A publié en 1893 la première étude chiffrée des rêves. Harvard lui a refusé le doctorat qu'elle avait mérité, parce qu'elle était une femme. | europe-moyen-age-xixe
+Carl Gustav Jung | 1875-1961 | Psychiatre | Lit le rêve sans déguisement, préfère les séries. Ses archétypes restent une hypothèse. | jung
+Charlotte Beradt | 1907-1986 | Journaliste | A recueilli clandestinement des rêves dans l'Allemagne nazie. | reves-collectifs
+Nathaniel Kleitman | 1895-1999 | Physiologiste | Fondateur du premier laboratoire du sommeil, à Chicago. A passé un mois dans une grotte pour étudier les rythmes. | sommeil-paradoxal
+Eugene Aserinsky | 1921-1998 | Physiologiste | Étudiant sans le sou, il remarque les mouvements oculaires rapides en enregistrant son propre fils. | sommeil-paradoxal
+William Dement | 1928-2020 | Médecin | A lié stades et récits, puis fondé la médecine du sommeil à Stanford. | architecture-du-sommeil
+Michel Jouvet | 1925-2017 | Neurophysiologiste | Inventeur du mot « sommeil paradoxal ». Ses chats ont montré ce qui se passe quand l'atonie disparaît. | sommeil-paradoxal
+Calvin S. Hall | 1909-1985 | Psychologue | A remplacé l'interprétation par le comptage et réuni des dizaines de milliers de récits. | contenu
+David Foulkes | | Psychologue | A montré que l'on rêve hors du sommeil paradoxal, et que les jeunes enfants racontent peu. | enfants
+Rosalind Cartwright | 1922-2021 | Psychologue | A suivi les rêves de personnes en plein divorce. Pionnière du lien entre rêves et humeur. | emotions
+Allan Hobson | 1933-2021 | Psychiatre | Auteur de l'activation-synthèse, adversaire infatigable de Freud, et capable de réviser son modèle. | hobson-solms
+Mark Solms | né en 1961 | Neuropsychologue, psychanalyste | A interrogé des centaines de patients cérébrolésés et montré que rêve et sommeil paradoxal se dissocient. | hobson-solms
+G. William Domhoff | né en 1936 | Psychologue, sociologue | Gardien des données et critique des théories trop belles. Défend un rêve sans fonction propre. | sans-fonction
+Keith Hearne | | Psychologue | Premier à enregistrer un signal envoyé depuis un rêve lucide, en 1975. | reve-lucide
+Stephen LaBerge | | Psychophysiologiste | A établi le rêve lucide dans la littérature scientifique et mis au point le MILD. | induire-un-reve-lucide
+Deirdre Barrett | | Psychologue | Travaille sur l'incubation de problèmes et les rêves de crise, de la guerre à la pandémie. | creativite
+Antti Revonsuo | | Neuroscientifique, philosophe | Auteur de la simulation de menaces, théorie évolutive qui a eu le mérite de faire des prédictions. | simulations
+Tore Nielsen | | Psychologue | Dirige le laboratoire des rêves et cauchemars de Montréal. Thèmes typiques, modèles du cauchemar, et fromage. | reves-typiques
+Antonio Zadra | | Psychologue | Chercheur montréalais, spécialiste des cauchemars et des rêves récurrents. | reves-typiques
+Michael Schredl | | Psychologue | A publié des centaines d'articles de mesure sur le rappel, les thèmes et la continuité. | continuite
+Robert Stickgold | | Neuroscientifique | De Tetris aux labyrinthes, a étudié le passage du jour dans la nuit. | memoire
+Isabelle Arnulf | | Neurologue | À la Pitié-Salpêtrière, explore les rêves par leurs troubles : somnambules, narcoleptiques, dormeurs agités. | agir-ses-reves
+Perrine Ruby | | Neuroscientifique | À Lyon, compare grands et petits rappeleurs et rappelle la différence entre rêver et se souvenir. | se-souvenir
+Francesca Siclari | | Neurologue | A dirigé les études qui ont révélé la zone chaude postérieure. | ou-nait-le-reve
+Carlos Schenck | | Psychiatre | A décrit avec Mark Mahowald le trouble du comportement en sommeil paradoxal. | agir-ses-reves
+Jennifer Windt | | Philosophe | A construit une définition du rêve utilisable par les philosophes et les laboratoires. | philosophie
+Erin Wamsley | | Neuroscientifique | A montré que rêver d'une tâche accompagne un meilleur souvenir. | memoire
+Karen Konkoly | | Neuroscientifique | Première autrice de l'étude sur le dialogue en temps réel avec des rêveurs. | dialoguer-avec-un-dormeur
+Bernard Lahire | né en 1963 | Sociologue | A proposé une théorie sociologique du rêve, attentive aux trajectoires de vie. | continuite
+Davi Kopenawa | né vers 1956 | Chamane et porte-parole yanomami | A dicté La Chute du ciel, où le rêve est un mode de connaissance, et une critique de ceux qui ne rêvent que d'eux-mêmes. | peuples-autochtones

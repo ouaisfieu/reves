@@ -1,0 +1,3980 @@
+{
+ "aserinsky1953": {
+  "auteurs": [
+   "Aserinsky E.",
+   "Kleitman N."
+  ],
+  "annee": "1953",
+  "titre": "Regularly occurring periods of eye motility, and concomitant phenomena, during sleep",
+  "revue": "Science",
+  "vol": "118",
+  "pages": "273–274",
+  "doi": "10.1126/science.118.3062.273",
+  "type": "article"
+ },
+ "dement1957cycle": {
+  "auteurs": [
+   "Dement W.",
+   "Kleitman N."
+  ],
+  "annee": "1957",
+  "titre": "Cyclic variations in EEG during sleep and their relations to eye movements, body motility, and dreaming",
+  "revue": "Electroencephalography and Clinical Neurophysiology",
+  "vol": "9",
+  "pages": "673–690",
+  "doi": "10.1016/0013-4694(57)90088-3",
+  "type": "article"
+ },
+ "dement1957": {
+  "auteurs": [
+   "Dement W.",
+   "Kleitman N."
+  ],
+  "annee": "1957",
+  "titre": "The relation of eye movements during sleep to dream activity: an objective method for the study of dreaming",
+  "revue": "Journal of Experimental Psychology",
+  "vol": "53",
+  "pages": "339–346",
+  "doi": "10.1037/h0048189",
+  "type": "article"
+ },
+ "dement1958": {
+  "auteurs": [
+   "Dement W.",
+   "Wolpert E.A."
+  ],
+  "annee": "1958",
+  "titre": "The relation of eye movements, body motility, and external stimuli to dream content",
+  "revue": "Journal of Experimental Psychology",
+  "vol": "55",
+  "pages": "543–553",
+  "doi": "10.1037/h0040031",
+  "type": "article"
+ },
+ "foulkes1962": {
+  "auteurs": [
+   "Foulkes D."
+  ],
+  "annee": "1962",
+  "titre": "Dream reports from different stages of sleep",
+  "revue": "Journal of Abnormal and Social Psychology",
+  "vol": "65",
+  "pages": "14–25",
+  "doi": "10.1037/h0040431",
+  "type": "article"
+ },
+ "nielsen2000": {
+  "auteurs": [
+   "Nielsen T.A."
+  ],
+  "annee": "2000",
+  "titre": "A review of mentation in REM and NREM sleep: “covert” REM sleep as a possible reconciliation of two opposing models",
+  "revue": "Behavioral and Brain Sciences",
+  "vol": "23",
+  "pages": "851–866",
+  "doi": "10.1017/s0140525x0000399x",
+  "type": "article"
+ },
+ "solms2000": {
+  "auteurs": [
+   "Solms M."
+  ],
+  "annee": "2000",
+  "titre": "Dreaming and REM sleep are controlled by different brain mechanisms",
+  "revue": "Behavioral and Brain Sciences",
+  "vol": "23",
+  "pages": "843–850",
+  "doi": "10.1017/s0140525x00003988",
+  "type": "article"
+ },
+ "hobson2000": {
+  "auteurs": [
+   "Hobson J.A.",
+   "Pace-Schott E.F.",
+   "Stickgold R."
+  ],
+  "annee": "2000",
+  "titre": "Dreaming and the brain: Toward a cognitive neuroscience of conscious states",
+  "revue": "Behavioral and Brain Sciences",
+  "vol": "23",
+  "pages": "793–842",
+  "doi": "10.1017/s0140525x00003976",
+  "type": "article"
+ },
+ "revonsuo2000": {
+  "auteurs": [
+   "Revonsuo A."
+  ],
+  "annee": "2000",
+  "titre": "The reinterpretation of dreams: An evolutionary hypothesis of the function of dreaming",
+  "revue": "Behavioral and Brain Sciences",
+  "vol": "23",
+  "pages": "877–901",
+  "doi": "10.1017/s0140525x00004015",
+  "type": "article"
+ },
+ "hobson1977": {
+  "auteurs": [
+   "Hobson J.A.",
+   "McCarley R.W."
+  ],
+  "annee": "1977",
+  "titre": "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process",
+  "revue": "American Journal of Psychiatry",
+  "vol": "134",
+  "pages": "1335–1348",
+  "doi": "10.1176/ajp.134.12.1335",
+  "type": "article"
+ },
+ "hobson2009": {
+  "auteurs": [
+   "Hobson J.A."
+  ],
+  "annee": "2009",
+  "titre": "REM sleep and dreaming: towards a theory of protoconsciousness",
+  "revue": "Nature Reviews Neuroscience",
+  "vol": "10",
+  "pages": "803–813",
+  "doi": "10.1038/nrn2716",
+  "type": "article"
+ },
+ "siclari2017": {
+  "auteurs": [
+   "Siclari F.",
+   "Baird B.",
+   "Perogamvros L.",
+   "et al."
+  ],
+  "annee": "2017",
+  "titre": "The neural correlates of dreaming",
+  "revue": "Nature Neuroscience",
+  "vol": "20",
+  "pages": "872–878",
+  "doi": "10.1038/nn.4545",
+  "pmc": "PMC5462120",
+  "type": "article"
+ },
+ "siclari2018": {
+  "auteurs": [
+   "Siclari F.",
+   "Bernardi G.",
+   "Cataldi J.",
+   "Tononi G."
+  ],
+  "annee": "2018",
+  "titre": "Dreaming in NREM sleep: a high-density EEG study of slow waves and spindles",
+  "revue": "Journal of Neuroscience",
+  "vol": "38",
+  "pages": "9175–9185",
+  "doi": "10.1523/jneurosci.0855-18.2018",
+  "type": "article"
+ },
+ "ruby2020": {
+  "auteurs": [
+   "Ruby P.M."
+  ],
+  "annee": "2020",
+  "titre": "The Neural Correlates of Dreaming Have Not Been Identified Yet. Commentary on “The Neural Correlates of Dreaming. Nat Neurosci. 2017”",
+  "revue": "Frontiers in Neuroscience",
+  "vol": "14",
+  "pages": "585470",
+  "doi": "10.3389/fnins.2020.585470",
+  "pmc": "PMC7662438",
+  "type": "article"
+ },
+ "wong2020": {
+  "auteurs": [
+   "Wong W.",
+   "Noreika V.",
+   "Móró L.",
+   "et al."
+  ],
+  "annee": "2020",
+  "titre": "The dream catcher experiment: Blinded analyses failed to detect markers of dreaming consciousness in EEG spectral power",
+  "revue": "Neuroscience of Consciousness",
+  "vol": "2020",
+  "pages": "niaa006",
+  "doi": "10.1093/nc/niaa006",
+  "type": "article"
+ },
+ "wong2025": {
+  "auteurs": [
+   "Wong W.",
+   "Herzog R.",
+   "Andrade K.C.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "A dream EEG and mentation database",
+  "revue": "Nature Communications",
+  "vol": "16",
+  "pages": "7495",
+  "doi": "10.1038/s41467-025-61945-1",
+  "pmc": "PMC12350935",
+  "type": "article"
+ },
+ "nir2010": {
+  "auteurs": [
+   "Nir Y.",
+   "Tononi G."
+  ],
+  "annee": "2010",
+  "titre": "Dreaming and the brain: from phenomenology to neurophysiology",
+  "revue": "Trends in Cognitive Sciences",
+  "vol": "14",
+  "pages": "88–100",
+  "doi": "10.1016/j.tics.2009.12.001",
+  "pmc": "PMC2814941",
+  "type": "article"
+ },
+ "maquet1996": {
+  "auteurs": [
+   "Maquet P.",
+   "Péters J.",
+   "Aerts J.",
+   "et al."
+  ],
+  "annee": "1996",
+  "titre": "Functional neuroanatomy of human rapid-eye-movement sleep and dreaming",
+  "revue": "Nature",
+  "vol": "383",
+  "pages": "163–166",
+  "doi": "10.1038/383163a0",
+  "type": "article"
+ },
+ "braun1997": {
+  "auteurs": [
+   "Braun A.R.",
+   "Balkin T.J.",
+   "Wesensten N.J.",
+   "et al."
+  ],
+  "annee": "1997",
+  "titre": "Regional cerebral blood flow throughout the sleep-wake cycle. An H2(15)O PET study",
+  "revue": "Brain",
+  "vol": "120",
+  "pages": "1173–1197",
+  "doi": "10.1093/brain/120.7.1173",
+  "type": "article"
+ },
+ "eichenlaub2014": {
+  "auteurs": [
+   "Eichenlaub J.B.",
+   "Nicolas A.",
+   "Daltrozzo J.",
+   "et al."
+  ],
+  "annee": "2014",
+  "titre": "Resting brain activity varies with dream recall frequency between subjects",
+  "revue": "Neuropsychopharmacology",
+  "vol": "39",
+  "pages": "1594–1602",
+  "doi": "10.1038/npp.2014.6",
+  "type": "article"
+ },
+ "eichenlaub2014b": {
+  "auteurs": [
+   "Eichenlaub J.B.",
+   "Bertrand O.",
+   "Morlet D.",
+   "Ruby P."
+  ],
+  "annee": "2014",
+  "titre": "Brain reactivity differentiates subjects with high and low dream recall frequencies during both sleep and wakefulness",
+  "revue": "Cerebral Cortex",
+  "vol": "24",
+  "pages": "1206–1215",
+  "doi": "10.1093/cercor/bhs388",
+  "type": "article"
+ },
+ "vallat2018": {
+  "auteurs": [
+   "Vallat R.",
+   "Eichenlaub J.B.",
+   "Nicolas A.",
+   "Ruby P."
+  ],
+  "annee": "2018",
+  "titre": "Dream Recall Frequency Is Associated With Medial Prefrontal Cortex White-Matter Density",
+  "revue": "Frontiers in Psychology",
+  "vol": "9",
+  "pages": "1856",
+  "doi": "10.3389/fpsyg.2018.01856",
+  "pmc": "PMC6171441",
+  "type": "article"
+ },
+ "vallat2022": {
+  "auteurs": [
+   "Vallat R.",
+   "Turker B.",
+   "Nicolas A.",
+   "Ruby P."
+  ],
+  "annee": "2022",
+  "titre": "High Dream Recall Frequency is Associated with Increased Creativity and Default Mode Network Connectivity",
+  "revue": "Nature and Science of Sleep",
+  "vol": "14",
+  "pages": "265–275",
+  "doi": "10.2147/nss.s342137",
+  "type": "article"
+ },
+ "vallat2017": {
+  "auteurs": [
+   "Vallat R.",
+   "Chatard B.",
+   "Blagrove M.",
+   "Ruby P."
+  ],
+  "annee": "2017",
+  "titre": "Characteristics of the memory sources of dreams: A new version of the content-matching paradigm to take mundane and remote memories into account",
+  "revue": "PLOS ONE",
+  "vol": "12",
+  "pages": "e0185262",
+  "doi": "10.1371/journal.pone.0185262",
+  "pmc": "PMC5636081",
+  "type": "article"
+ },
+ "horikawa2013": {
+  "auteurs": [
+   "Horikawa T.",
+   "Tamaki M.",
+   "Miyawaki Y.",
+   "Kamitani Y."
+  ],
+  "annee": "2013",
+  "titre": "Neural Decoding of Visual Imagery During Sleep",
+  "revue": "Science",
+  "vol": "340",
+  "pages": "639–642",
+  "doi": "10.1126/science.1234330",
+  "type": "article"
+ },
+ "horikawa2017": {
+  "auteurs": [
+   "Horikawa T.",
+   "Kamitani Y."
+  ],
+  "annee": "2017",
+  "titre": "Hierarchical Neural Representation of Dreamed Objects Revealed by Brain Decoding with Deep Neural Network Features",
+  "revue": "Frontiers in Computational Neuroscience",
+  "vol": "11",
+  "pages": "4",
+  "doi": "10.3389/fncom.2017.00004",
+  "pmc": "PMC5281549",
+  "type": "article"
+ },
+ "wamsley2010": {
+  "auteurs": [
+   "Wamsley E.J.",
+   "Tucker M.",
+   "Payne J.D.",
+   "et al."
+  ],
+  "annee": "2010",
+  "titre": "Dreaming of a learning task is associated with enhanced sleep-dependent memory consolidation",
+  "revue": "Current Biology",
+  "vol": "20",
+  "pages": "850–855",
+  "doi": "10.1016/j.cub.2010.03.027",
+  "type": "article"
+ },
+ "wamsley2019": {
+  "auteurs": [
+   "Wamsley E.J.",
+   "Stickgold R."
+  ],
+  "annee": "2019",
+  "titre": "Dreaming of a learning task is associated with enhanced memory consolidation: Replication in an overnight sleep study",
+  "revue": "Journal of Sleep Research",
+  "vol": "28",
+  "pages": "e12749",
+  "doi": "10.1111/jsr.12749",
+  "type": "article"
+ },
+ "hudachek2023": {
+  "auteurs": [
+   "Hudachek L.",
+   "Wamsley E.J."
+  ],
+  "annee": "2023",
+  "titre": "A meta-analysis of the relation between dream content and memory consolidation",
+  "revue": "Sleep",
+  "vol": "46",
+  "pages": "zsad111",
+  "doi": "10.1093/sleep/zsad111",
+  "type": "article"
+ },
+ "wilson1994": {
+  "auteurs": [
+   "Wilson M.A.",
+   "McNaughton B.L."
+  ],
+  "annee": "1994",
+  "titre": "Reactivation of hippocampal ensemble memories during sleep",
+  "revue": "Science",
+  "vol": "265",
+  "pages": "676–679",
+  "doi": "10.1126/science.8036517",
+  "type": "article"
+ },
+ "louie2001": {
+  "auteurs": [
+   "Louie K.",
+   "Wilson M.A."
+  ],
+  "annee": "2001",
+  "titre": "Temporally Structured Replay of Awake Hippocampal Ensemble Activity during Rapid Eye Movement Sleep",
+  "revue": "Neuron",
+  "vol": "29",
+  "pages": "145–156",
+  "doi": "10.1016/s0896-6273(01)00186-6",
+  "type": "article"
+ },
+ "dave2000": {
+  "auteurs": [
+   "Dave A.S.",
+   "Margoliash D."
+  ],
+  "annee": "2000",
+  "titre": "Song replay during sleep and computational rules for sensorimotor vocal learning",
+  "revue": "Science",
+  "vol": "290",
+  "pages": "812–816",
+  "doi": "10.1126/science.290.5492.812",
+  "type": "article"
+ },
+ "sheinidelson2016": {
+  "auteurs": [
+   "Shein-Idelson M.",
+   "Ondracek J.M.",
+   "Liaw H.P.",
+   "et al."
+  ],
+  "annee": "2016",
+  "titre": "Slow waves, sharp waves, ripples, and REM in sleeping dragons",
+  "revue": "Science",
+  "vol": "352",
+  "pages": "590–595",
+  "doi": "10.1126/science.aaf3621",
+  "type": "article"
+ },
+ "medeiros2021": {
+  "auteurs": [
+   "Medeiros S.L.S.",
+   "Paiva M.M.M.",
+   "Lopes P.H.",
+   "et al."
+  ],
+  "annee": "2021",
+  "titre": "Cyclic alternation of quiet and active sleep states in the octopus",
+  "revue": "iScience",
+  "vol": "24",
+  "pages": "102223",
+  "doi": "10.1016/j.isci.2021.102223",
+  "type": "article"
+ },
+ "pophale2023": {
+  "auteurs": [
+   "Pophale A.",
+   "Shimizu K.",
+   "Mano T.",
+   "et al."
+  ],
+  "annee": "2023",
+  "titre": "Wake-like skin patterning and neural activity during octopus sleep",
+  "revue": "Nature",
+  "vol": "619",
+  "pages": "129–134",
+  "doi": "10.1038/s41586-023-06203-4",
+  "pmc": "PMC10322707",
+  "type": "article"
+ },
+ "rossler2022": {
+  "auteurs": [
+   "Rößler D.C.",
+   "Kim K.",
+   "De Agrò M.",
+   "et al."
+  ],
+  "annee": "2022",
+  "titre": "Regularly occurring bouts of retinal movements suggest an REM sleep–like state in jumping spiders",
+  "revue": "PNAS",
+  "vol": "119",
+  "pages": "e2204754119",
+  "doi": "10.1073/pnas.2204754119",
+  "pmc": "PMC9388130",
+  "type": "article"
+ },
+ "nielsen2003": {
+  "auteurs": [
+   "Nielsen T.A.",
+   "Zadra A.L.",
+   "Simard V.",
+   "et al."
+  ],
+  "annee": "2003",
+  "titre": "The typical dreams of Canadian university students",
+  "revue": "Dreaming",
+  "vol": "13",
+  "pages": "211–235",
+  "doi": "10.1023/b:drem.0000003144.40929.0b",
+  "type": "article"
+ },
+ "schredl2004": {
+  "auteurs": [
+   "Schredl M.",
+   "Ciric P.",
+   "Gotz S.",
+   "Wittmann L."
+  ],
+  "annee": "2004",
+  "titre": "Typical dreams: stability and gender differences",
+  "revue": "Journal of Psychology",
+  "vol": "138",
+  "pages": "485–494",
+  "doi": "10.3200/jrlp.138.6.485-494",
+  "type": "article"
+ },
+ "rozen2018": {
+  "auteurs": [
+   "Rozen N.",
+   "Soffer-Dudek N."
+  ],
+  "annee": "2018",
+  "titre": "Dreams of Teeth Falling Out: An Empirical Investigation of Physiological and Psychological Correlates",
+  "revue": "Frontiers in Psychology",
+  "vol": "9",
+  "pages": "1812",
+  "doi": "10.3389/fpsyg.2018.01812",
+  "pmc": "PMC6168631",
+  "type": "article"
+ },
+ "meaidi2014": {
+  "auteurs": [
+   "Meaidi A.",
+   "Jennum P.",
+   "Ptito M.",
+   "Kupers R."
+  ],
+  "annee": "2014",
+  "titre": "The sensory construction of dreams and nightmare frequency in congenitally blind and late blind individuals",
+  "revue": "Sleep Medicine",
+  "vol": "15",
+  "pages": "586–595",
+  "doi": "10.1016/j.sleep.2013.12.008",
+  "type": "article"
+ },
+ "murzyn2008": {
+  "doi": "10.1016/j.concog.2008.09.002",
+  "annee": "2008",
+  "titre": "Do we only dream in colour? A comparison of reported dream colour in younger and older adults with different experiences of black and white media",
+  "revue": "Consciousness and Cognition",
+  "vol": "17",
+  "pages": "1228–1237",
+  "auteurs": [
+   "Murzyn E."
+  ],
+  "type": "article"
+ },
+ "schwitzgebel2002": {
+  "doi": "10.1016/s0039-3681(02)00033-x",
+  "annee": "2002",
+  "titre": "Why did we think we dreamed in black and white?",
+  "revue": "Studies in History and Philosophy of Science",
+  "vol": "33",
+  "pages": "649–660",
+  "auteurs": [
+   "Schwitzgebel E."
+  ],
+  "type": "article"
+ },
+ "nielsen2004": {
+  "auteurs": [
+   "Nielsen T.A.",
+   "Kuiken D.",
+   "Alain G.",
+   "et al."
+  ],
+  "annee": "2004",
+  "titre": "Immediate and delayed incorporations of events into dreams: further replication and implications for dream function",
+  "revue": "Journal of Sleep Research",
+  "vol": "13",
+  "pages": "327–336",
+  "doi": "10.1111/j.1365-2869.2004.00421.x",
+  "type": "article"
+ },
+ "frankl2021": {
+  "auteurs": [
+   "Fränkl E.",
+   "Scarpelli S.",
+   "Nadorff M.",
+   "et al."
+  ],
+  "annee": "2021",
+  "titre": "How our dreams changed during the COVID-19 pandemic: Effects and correlates of dream recall frequency-a multinational study on 19,355 adults",
+  "revue": "Nature and Science of Sleep",
+  "vol": "13",
+  "pages": "1573–1591",
+  "doi": "10.2147/nss.s324142",
+  "type": "article"
+ },
+ "scarpelli2022covid": {
+  "auteurs": [
+   "Gorgoni M.",
+   "Scarpelli S.",
+   "Alfonsi V.",
+   "De Gennaro L."
+  ],
+  "annee": "2022",
+  "titre": "Dreaming during the COVID-19 pandemic: A narrative review",
+  "revue": "Neuroscience & Biobehavioral Reviews",
+  "vol": "138",
+  "pages": "104710",
+  "doi": "10.1016/j.neubiorev.2022.104710",
+  "pmc": "PMC9132492",
+  "type": "article"
+ },
+ "kerr2014": {
+  "auteurs": [
+   "Kerr C.W.",
+   "Donnelly J.P.",
+   "Wright S.T.",
+   "et al."
+  ],
+  "annee": "2014",
+  "titre": "End-of-life dreams and visions: a longitudinal study of hospice patients’ experiences",
+  "revue": "Journal of Palliative Medicine",
+  "vol": "17",
+  "pages": "296–303",
+  "doi": "10.1089/jpm.2013.0371",
+  "type": "article"
+ },
+ "saunders2016": {
+  "auteurs": [
+   "Saunders D.T.",
+   "Roe C.A.",
+   "Smith G.",
+   "Clegg H."
+  ],
+  "annee": "2016",
+  "titre": "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research",
+  "revue": "Consciousness and Cognition",
+  "vol": "43",
+  "pages": "197–215",
+  "doi": "10.1016/j.concog.2016.06.002",
+  "type": "article"
+ },
+ "baird2019": {
+  "auteurs": [
+   "Baird B.",
+   "Mota-Rolim S.A.",
+   "Dresler M."
+  ],
+  "annee": "2019",
+  "titre": "The cognitive neuroscience of lucid dreaming",
+  "revue": "Neuroscience & Biobehavioral Reviews",
+  "vol": "100",
+  "pages": "305–323",
+  "doi": "10.1016/j.neubiorev.2019.03.008",
+  "pmc": "PMC6451677",
+  "type": "article"
+ },
+ "baird2022": {
+  "auteurs": [
+   "Baird B.",
+   "Tononi G.",
+   "LaBerge S."
+  ],
+  "annee": "2022",
+  "titre": "Lucid dreaming occurs in activated rapid eye movement sleep, not a mixture of sleep and wakefulness",
+  "revue": "Sleep",
+  "vol": "45",
+  "pages": "zsab294",
+  "doi": "10.1093/sleep/zsab294",
+  "type": "article"
+ },
+ "voss2009": {
+  "auteurs": [
+   "Voss U.",
+   "Holzmann R.",
+   "Tuin I.",
+   "Hobson J.A."
+  ],
+  "annee": "2009",
+  "titre": "Lucid dreaming: a state of consciousness with features of both waking and non-lucid dreaming",
+  "revue": "Sleep",
+  "vol": "32",
+  "pages": "1191–1200",
+  "doi": "10.1093/sleep/32.9.1191",
+  "type": "article"
+ },
+ "voss2014": {
+  "auteurs": [
+   "Voss U.",
+   "Holzmann R.",
+   "Hobson A.",
+   "et al."
+  ],
+  "annee": "2014",
+  "titre": "Induction of self awareness in dreams through frontal low current stimulation of gamma activity",
+  "revue": "Nature Neuroscience",
+  "vol": "17",
+  "pages": "810–812",
+  "doi": "10.1038/nn.3719",
+  "type": "article"
+ },
+ "aspy2020": {
+  "auteurs": [
+   "Aspy D.J."
+  ],
+  "annee": "2020",
+  "titre": "Findings From the International Lucid Dream Induction Study",
+  "revue": "Frontiers in Psychology",
+  "vol": "11",
+  "pages": "1746",
+  "doi": "10.3389/fpsyg.2020.01746",
+  "pmc": "PMC7379166",
+  "type": "article"
+ },
+ "aspy2017": {
+  "auteurs": [
+   "Aspy D.J.",
+   "Delfabbro P.",
+   "Proeve M.",
+   "Mohr P."
+  ],
+  "annee": "2017",
+  "titre": "Reality testing and the mnemonic induction of lucid dreams: findings from the national australian lucid dream induction Study",
+  "revue": "Dreaming",
+  "vol": "27",
+  "pages": "206–231",
+  "doi": "10.1037/drm0000059",
+  "type": "article"
+ },
+ "laberge2018": {
+  "auteurs": [
+   "LaBerge S.",
+   "LaMarca K.",
+   "Baird B."
+  ],
+  "annee": "2018",
+  "titre": "Pre-sleep treatment with galantamine stimulates lucid dreaming: A double-blind, placebo-controlled, crossover study",
+  "revue": "PLOS ONE",
+  "vol": "13",
+  "pages": "e0201246",
+  "doi": "10.1371/journal.pone.0201246",
+  "type": "article"
+ },
+ "laberge2018b": {
+  "auteurs": [
+   "Laberge S.",
+   "Baird B.",
+   "Zimbardo P.G."
+  ],
+  "annee": "2018",
+  "titre": "Smooth tracking of visual targets distinguishes lucid REM sleep dreaming and waking perception from imagination",
+  "revue": "Nature Communications",
+  "vol": "9",
+  "pages": "3298",
+  "doi": "10.1038/s41467-018-05547-0",
+  "type": "article"
+ },
+ "laberge1981": {
+  "auteurs": [
+   "LaBerge S.",
+   "Nagel L.",
+   "Dement W.",
+   "Zarcone V."
+  ],
+  "annee": "1981",
+  "titre": "Lucid dreaming verified by volitional communication during REM sleep",
+  "revue": "Perceptual and Motor Skills",
+  "vol": "52",
+  "pages": "727–732",
+  "doi": "10.2466/pms.1981.52.3.727",
+  "type": "article"
+ },
+ "konkoly2021": {
+  "auteurs": [
+   "Konkoly K.R.",
+   "Appel K.",
+   "Chabani E.",
+   "et al."
+  ],
+  "annee": "2021",
+  "titre": "Real-time dialogue between experimenters and dreamers during REM sleep",
+  "revue": "Current Biology",
+  "vol": "31",
+  "pages": "1417–1427",
+  "doi": "10.1016/j.cub.2021.01.026",
+  "pmc": "PMC8162929",
+  "type": "article"
+ },
+ "konkoly2026": {
+  "auteurs": [
+   "Konkoly K.R.",
+   "Morris D.J.",
+   "Hurka K.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "Creative problem-solving after experimentally provoking dreams of unsolved puzzles during REM sleep",
+  "revue": "Neuroscience of Consciousness",
+  "vol": "2026",
+  "pages": "niaf067",
+  "doi": "10.1093/nc/niaf067",
+  "pmc": "PMC12875123",
+  "type": "article"
+ },
+ "demirel2025": {
+  "auteurs": [
+   "Demirel Ç.",
+   "Gott J.",
+   "Appel K.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "Electrophysiological Correlates of Lucid Dreaming: Sensor and Source Level Signatures",
+  "revue": "Journal of Neuroscience",
+  "vol": "45",
+  "pages": "e2237242025",
+  "doi": "10.1523/jneurosci.2237-24.2025",
+  "type": "article"
+ },
+ "morgenthaler2018": {
+  "auteurs": [
+   "Morgenthaler T.I.",
+   "Auerbach S.",
+   "Casey K.R.",
+   "et al."
+  ],
+  "annee": "2018",
+  "titre": "Position paper for the treatment of nightmare disorder in adults: An American Academy of Sleep Medicine position paper",
+  "revue": "Journal of Clinical Sleep Medicine",
+  "vol": "14",
+  "pages": "1041–1055",
+  "doi": "10.5664/jcsm.7178",
+  "type": "article"
+ },
+ "sharpless2011": {
+  "auteurs": [
+   "Sharpless B.A.",
+   "Barber J.P."
+  ],
+  "annee": "2011",
+  "titre": "Lifetime prevalence rates of sleep paralysis: a systematic review",
+  "revue": "Sleep Medicine Reviews",
+  "vol": "15",
+  "pages": "311–315",
+  "doi": "10.1016/j.smrv.2011.01.007",
+  "type": "article"
+ },
+ "postuma2019": {
+  "auteurs": [
+   "Postuma R.B.",
+   "Iranzo A.",
+   "Hu M.",
+   "et al."
+  ],
+  "annee": "2019",
+  "titre": "Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder: a multicentre study",
+  "revue": "Brain",
+  "vol": "142",
+  "pages": "744–759",
+  "doi": "10.1093/brain/awz030",
+  "pmc": "PMC6391615",
+  "type": "article"
+ },
+ "schenck1986": {
+  "auteurs": [
+   "Schenck C.H.",
+   "Bundlie S.R.",
+   "Ettinger M.G.",
+   "Mahowald M.W."
+  ],
+  "annee": "1986",
+  "titre": "Chronic behavioral disorders of human REM sleep: A new category of parasomnia",
+  "revue": "Sleep",
+  "vol": "9",
+  "pages": "293–308",
+  "doi": "10.1093/sleep/9.2.293",
+  "type": "article"
+ },
+ "harris2020": {
+  "auteurs": [
+   "Harris L.M.",
+   "Huang X.",
+   "Linthicum K.P.",
+   "et al."
+  ],
+  "annee": "2020",
+  "titre": "Sleep disturbances as risk factors for suicidal thoughts and behaviours: a meta-analysis of longitudinal studies",
+  "revue": "Scientific Reports",
+  "vol": "10",
+  "pages": "13888",
+  "doi": "10.1038/s41598-020-70866-6",
+  "type": "article"
+ },
+ "liu2020": {
+  "auteurs": [
+   "Liu R.T.",
+   "Steele S.J.",
+   "Hamilton J.L.",
+   "et al."
+  ],
+  "annee": "2020",
+  "titre": "Sleep and suicide: A systematic review and meta-analysis of longitudinal studies",
+  "revue": "Clinical Psychology Review",
+  "vol": "81",
+  "pages": "101895",
+  "doi": "10.1016/j.cpr.2020.101895",
+  "pmc": "PMC7731893",
+  "type": "article"
+ },
+ "raskind2018": {
+  "auteurs": [
+   "Raskind M.A.",
+   "Peskind E.R.",
+   "Chow B.",
+   "et al."
+  ],
+  "annee": "2018",
+  "titre": "Trial of prazosin for post-traumatic stress disorder in military veterans",
+  "revue": "New England Journal of Medicine",
+  "vol": "378",
+  "pages": "507–517",
+  "doi": "10.1056/nejmoa1507598",
+  "type": "article"
+ },
+ "raskind2013": {
+  "doi": "10.1176/appi.ajp.2013.12081133",
+  "annee": "2013",
+  "titre": "A trial of prazosin for combat trauma PTSD with nightmares in active-duty soldiers returned from Iraq and Afghanistan",
+  "revue": "American Journal of Psychiatry",
+  "vol": "170",
+  "pages": "1003–1010",
+  "auteurs": [
+   "Raskind M.A.",
+   "et al."
+  ],
+  "type": "article"
+ },
+ "krakow2001": {
+  "auteurs": [
+   "Krakow B.",
+   "Hollifield M.",
+   "Johnston L.",
+   "et al."
+  ],
+  "annee": "2001",
+  "titre": "Imagery rehearsal therapy for chronic nightmares in sexual assault survivors with posttraumatic stress disorder: A randomized controlled trial",
+  "revue": "JAMA",
+  "vol": "286",
+  "pages": "537–545",
+  "doi": "10.1001/jama.286.5.537",
+  "type": "article"
+ },
+ "casement2012": {
+  "auteurs": [
+   "Casement M.D.",
+   "Swanson L.M."
+  ],
+  "annee": "2012",
+  "titre": "A Meta-analysis of Imagery Rehearsal for Post-trauma Nightmares: Effects on Nightmare Frequency, Sleep Quality, and Posttraumatic Stress",
+  "revue": "Clinical Psychology Review",
+  "vol": "32",
+  "pages": "566–574",
+  "doi": "10.1016/j.cpr.2012.06.002",
+  "pmc": "PMC4120639",
+  "type": "article"
+ },
+ "schwartz2022": {
+  "auteurs": [
+   "Schwartz S.",
+   "Clerget A.",
+   "Perogamvros L."
+  ],
+  "annee": "2022",
+  "titre": "Enhancing imagery rehearsal therapy for nightmares with targeted memory reactivation",
+  "revue": "Current Biology",
+  "vol": "32",
+  "pages": "4808–4816",
+  "doi": "10.1016/j.cub.2022.09.032",
+  "type": "article"
+ },
+ "barrett1993": {
+  "auteurs": [
+   "Barrett D."
+  ],
+  "annee": "1993",
+  "titre": "The ‘committee of sleep’: A study of dream incubation for problem solving",
+  "revue": "Dreaming",
+  "vol": "3",
+  "pages": "115–122",
+  "doi": "10.1037/h0094375",
+  "type": "article"
+ },
+ "lacaux2021": {
+  "auteurs": [
+   "Lacaux C.",
+   "Andrillon T.",
+   "Bastoul C.",
+   "et al."
+  ],
+  "annee": "2021",
+  "titre": "Sleep onset is a creative sweet spot",
+  "revue": "Science Advances",
+  "vol": "7",
+  "pages": "eabj5866",
+  "doi": "10.1126/sciadv.abj5866",
+  "type": "article"
+ },
+ "lowe2025": {
+  "auteurs": [
+   "Löwe A.T.",
+   "Petzka M.",
+   "Tzegka M.M.",
+   "Schuck N.W."
+  ],
+  "annee": "2025",
+  "titre": "N2 sleep promotes the occurrence of ‘aha’ moments in a perceptual insight task",
+  "revue": "PLOS Biology",
+  "vol": "23",
+  "pages": "e3003185",
+  "doi": "10.1371/journal.pbio.3003185",
+  "pmc": "PMC12200826",
+  "type": "article"
+ },
+ "haar2020": {
+  "auteurs": [
+   "Haar Horowitz A.",
+   "Cunningham T.J.",
+   "Maes P.",
+   "Stickgold R."
+  ],
+  "annee": "2020",
+  "titre": "Dormio: A Targeted Dream Incubation Device",
+  "revue": "Consciousness and Cognition",
+  "vol": "83",
+  "pages": "102938",
+  "doi": "10.1016/j.concog.2020.102938",
+  "pmc": "PMC7590944",
+  "type": "article"
+ },
+ "haar2023": {
+  "auteurs": [
+   "Haar Horowitz A.",
+   "Esfahany K.",
+   "Gálvez T.V.",
+   "et al."
+  ],
+  "annee": "2023",
+  "titre": "Targeted dream incubation at sleep onset increases post-sleep creative performance",
+  "revue": "Scientific Reports",
+  "vol": "13",
+  "pages": "7319",
+  "doi": "10.1038/s41598-023-31361-w",
+  "pmc": "PMC10185495",
+  "type": "article"
+ },
+ "hoel2021": {
+  "auteurs": [
+   "Hoel E."
+  ],
+  "annee": "2021",
+  "titre": "The overfitted brain: Dreams evolved to assist generalization",
+  "revue": "Patterns",
+  "vol": "2",
+  "pages": "100244",
+  "doi": "10.1016/j.patter.2021.100244",
+  "pmc": "PMC8134940",
+  "type": "article"
+ },
+ "eagleman2021": {
+  "auteurs": [
+   "Eagleman D.M.",
+   "Vaughn D.A."
+  ],
+  "annee": "2021",
+  "titre": "The defensive activation theory: REM sleep as a mechanism to prevent takeover of the visual cortex",
+  "revue": "Frontiers in Neuroscience",
+  "vol": "15",
+  "pages": "632853",
+  "doi": "10.3389/fnins.2021.632853",
+  "type": "article"
+ },
+ "crick1983": {
+  "auteurs": [
+   "Crick F.",
+   "Mitchison G."
+  ],
+  "annee": "1983",
+  "titre": "The function of dream sleep",
+  "revue": "Nature",
+  "vol": "304",
+  "pages": "111–114",
+  "doi": "10.1038/304111a0",
+  "type": "article"
+ },
+ "elce2025": {
+  "auteurs": [
+   "Elce V.",
+   "Bergamo D.",
+   "Bontempi G.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "The individual determinants of morning dream recall",
+  "revue": "Communications Psychology",
+  "vol": "3",
+  "pages": "25",
+  "doi": "10.1038/s44271-025-00191-z",
+  "pmc": "PMC11836467",
+  "type": "article"
+ },
+ "zhang2024": {
+  "auteurs": [
+   "Zhang J.",
+   "Pena A.",
+   "Delano N.",
+   "et al."
+  ],
+  "annee": "2024",
+  "titre": "Evidence of an active role of dreaming in emotional memory processing shows that we dream to forget",
+  "revue": "Scientific Reports",
+  "vol": "14",
+  "pages": "8722",
+  "doi": "10.1038/s41598-024-58170-z",
+  "pmc": "PMC11018802",
+  "type": "article"
+ },
+ "samson2023": {
+  "auteurs": [
+   "Samson D.R.",
+   "Clerget A.",
+   "Abbas N.",
+   "et al."
+  ],
+  "annee": "2023",
+  "titre": "Evidence for an emotional adaptive function of dreams: a cross-cultural study",
+  "revue": "Scientific Reports",
+  "vol": "13",
+  "pages": "16530",
+  "doi": "10.1038/s41598-023-43319-z",
+  "pmc": "PMC10545663",
+  "type": "article"
+ },
+ "morewedge2009": {
+  "auteurs": [
+   "Morewedge C.K.",
+   "Norton M.I."
+  ],
+  "annee": "2009",
+  "titre": "When dreaming is believing: the (motivated) interpretation of dream",
+  "revue": "Journal of Personality and Social Psychology",
+  "vol": "96",
+  "pages": "249–264",
+  "doi": "10.1037/a0013264",
+  "type": "article"
+ },
+ "wegner2004": {
+  "auteurs": [
+   "Wegner D.M.",
+   "Wenzlaff R.M.",
+   "Kozak M."
+  ],
+  "annee": "2004",
+  "titre": "The dream rebound",
+  "revue": "Psychological Science",
+  "vol": "15",
+  "pages": "232–236",
+  "doi": "10.1111/j.0963-7214.2004.00657.x",
+  "type": "article"
+ },
+ "stickgold2000": {
+  "auteurs": [
+   "Stickgold R.",
+   "Malia A.",
+   "Maguire D.",
+   "et al."
+  ],
+  "annee": "2000",
+  "titre": "Replaying the Game: Hypnagogic Images in Normals and Amnesics",
+  "revue": "Science",
+  "vol": "290",
+  "pages": "350–353",
+  "doi": "10.1126/science.290.5490.350",
+  "type": "article"
+ },
+ "yetish2015": {
+  "type": "article",
+  "auteurs": [
+   "Yetish G.",
+   "Kaplan H.",
+   "Gurven M.",
+   "et al."
+  ],
+  "annee": "2015",
+  "titre": "Natural Sleep and Its Seasonal Variations in Three Pre-industrial Societies",
+  "revue": "Current Biology",
+  "vol": "25",
+  "pages": "2862–2868",
+  "doi": "10.1016/j.cub.2015.09.046",
+  "pmc": "PMC4720388"
+ },
+ "ekirch2001": {
+  "doi": "10.1086/ahr/106.2.343",
+  "annee": "2001",
+  "titre": "Sleep we have lost: pre-industrial slumber in the British Isles",
+  "revue": "The American Historical Review",
+  "vol": "106",
+  "pages": "343–386",
+  "auteurs": [
+   "Ekirch A.R."
+  ],
+  "type": "article"
+ },
+ "boyce2023": {
+  "doi": "10.1017/mdh.2023.14",
+  "annee": "2023",
+  "titre": "Have we lost sleep? A reconsideration of segmented sleep in early modern England",
+  "revue": "Medical History",
+  "vol": "67",
+  "pages": "91–108",
+  "auteurs": [
+   "Boyce N."
+  ],
+  "type": "article"
+ },
+ "wehr1992": {
+  "doi": "10.1111/j.1365-2869.1992.tb00019.x",
+  "annee": "1992",
+  "titre": "In short photoperiods, human sleep is biphasic",
+  "revue": "Journal of Sleep Research",
+  "vol": "1",
+  "pages": "103–107",
+  "auteurs": [
+   "Wehr T.A."
+  ],
+  "type": "article"
+ },
+ "erlacher2014": {
+  "auteurs": [
+   "Erlacher D.",
+   "Schädlich M.",
+   "Stumbrys T.",
+   "Schredl M."
+  ],
+  "annee": "2014",
+  "titre": "Time for actions in lucid dreams: effects of task modality, length, and complexity",
+  "revue": "Frontiers in Psychology",
+  "vol": "4",
+  "pages": "1013",
+  "doi": "10.3389/fpsyg.2013.01013",
+  "pmc": "PMC3893623",
+  "type": "article"
+ },
+ "schredl2018": {
+  "annee": "2018",
+  "titre": "Nightmare themes: an online study of most recent nightmares and childhood nightmares",
+  "revue": "Journal of Clinical Sleep Medicine",
+  "vol": "14",
+  "pages": "465–471",
+  "auteurs": [
+   "Schredl M.",
+   "Göritz A.S."
+  ],
+  "type": "article",
+  "doi": "10.5664/jcsm.7002"
+ },
+ "robert2014": {
+  "auteurs": [
+   "Robert G.",
+   "Zadra A."
+  ],
+  "annee": "2014",
+  "titre": "Thematic and content analysis of idiopathic nightmares and bad dreams",
+  "revue": "Sleep",
+  "vol": "37",
+  "pages": "409–417",
+  "doi": "10.5665/sleep.3426",
+  "type": "article"
+ },
+ "levin2007": {
+  "auteurs": [
+   "Levin R.",
+   "Nielsen T.A."
+  ],
+  "annee": "2007",
+  "titre": "Disturbed dreaming, posttraumatic stress disorder, and affect distress: a review and neurocognitive model",
+  "revue": "Psychological Bulletin",
+  "vol": "133",
+  "pages": "482–528",
+  "doi": "10.1037/0033-2909.133.3.482",
+  "type": "article"
+ },
+ "izawa2019": {
+  "auteurs": [
+   "Izawa S.",
+   "Chowdhury S.",
+   "Miyazaki T.",
+   "et al."
+  ],
+  "annee": "2019",
+  "titre": "REM sleep-active MCH neurons are involved in forgetting hippocampus-dependent memories",
+  "revue": "Science",
+  "vol": "365",
+  "pages": "1308–1313",
+  "doi": "10.1126/science.aax9238",
+  "type": "article"
+ },
+ "domhoff2008": {
+  "auteurs": [
+   "Domhoff G.W.",
+   "Schneider A."
+  ],
+  "annee": "2008",
+  "titre": "Studying dream content using the archive and search engine on DreamBank.net",
+  "revue": "Consciousness and Cognition",
+  "vol": "17",
+  "pages": "1238–1247",
+  "doi": "10.1016/j.concog.2008.06.010",
+  "type": "article"
+ },
+ "fogli2020": {
+  "auteurs": [
+   "Fogli A.",
+   "Aiello L.M.",
+   "Quercia D."
+  ],
+  "annee": "2020",
+  "titre": "Our dreams, our selves: automatic analysis of dream reports",
+  "revue": "Royal Society Open Science",
+  "vol": "7",
+  "pages": "192080",
+  "doi": "10.1098/rsos.192080",
+  "pmc": "PMC7481704",
+  "type": "article"
+ },
+ "schredl2008": {
+  "auteurs": [
+   "Schredl M.",
+   "Reinhard I."
+  ],
+  "annee": "2008",
+  "titre": "Gender differences in dream recall: a meta-analysis",
+  "revue": "Journal of Sleep Research",
+  "vol": "17",
+  "pages": "125–131",
+  "doi": "10.1111/j.1365-2869.2008.00626.x",
+  "type": "article"
+ },
+ "siegel2001": {
+  "auteurs": [
+   "Siegel J.M."
+  ],
+  "annee": "2001",
+  "titre": "The REM sleep-memory consolidation hypothesis",
+  "revue": "Science",
+  "vol": "294",
+  "pages": "1058–1063",
+  "doi": "10.1126/science.1063049",
+  "type": "article"
+ },
+ "siegel2023": {
+  "auteurs": [
+   "Siegel J.M."
+  ],
+  "annee": "2023",
+  "titre": "REM sleep function: mythology vs. reality",
+  "revue": "Revue neurologique",
+  "vol": "179",
+  "pages": "643–648",
+  "doi": "10.1016/j.neurol.2023.08.002",
+  "pmc": "PMC10725301",
+  "type": "article"
+ },
+ "vertes2000": {
+  "auteurs": [
+   "Vertes R.P.",
+   "Eastman K.E."
+  ],
+  "annee": "2000",
+  "titre": "The case against memory consolidation in REM sleep",
+  "revue": "Behavioral and Brain Sciences",
+  "vol": "23",
+  "pages": "867–876",
+  "doi": "10.1017/s0140525x00004003",
+  "type": "article"
+ },
+ "lavie1984": {
+  "doi": "10.1212/wnl.34.1.118",
+  "annee": "1984",
+  "titre": "Localized pontine lesion: nearly total absence of REM sleep",
+  "revue": "Neurology",
+  "vol": "34",
+  "pages": "118",
+  "auteurs": [
+   "Lavie P.",
+   "Pratt H.",
+   "Scharf B.",
+   "et al."
+  ],
+  "type": "article"
+ },
+ "oudiette2012": {
+  "auteurs": [
+   "Oudiette D.",
+   "Dealberto M.-J.",
+   "Uguccioni G.",
+   "et al."
+  ],
+  "annee": "2012",
+  "titre": "Dreaming without REM sleep",
+  "revue": "Consciousness and Cognition",
+  "vol": "21",
+  "pages": "1129–1140",
+  "doi": "10.1016/j.concog.2012.04.010",
+  "type": "article"
+ },
+ "oudiette2009": {
+  "auteurs": [
+   "Oudiette D.",
+   "Leu S.",
+   "Pottier M.",
+   "et al."
+  ],
+  "annee": "2009",
+  "titre": "Dreamlike mentations during sleepwalking and sleep terrors in adults",
+  "revue": "Sleep",
+  "vol": "32",
+  "pages": "1621–1627",
+  "doi": "10.1093/sleep/32.12.1621",
+  "type": "article"
+ },
+ "herlin2015": {
+  "annee": "2015",
+  "titre": "Evidence that non-dreamers do dream: a REM sleep behaviour disorder model",
+  "revue": "Journal of Sleep Research",
+  "vol": "24",
+  "pages": "602–609",
+  "auteurs": [
+   "Herlin B.",
+   "Leu-Semenescu S.",
+   "Chaumereuil C.",
+   "Arnulf I."
+  ],
+  "type": "article",
+  "doi": "10.1111/jsr.12323"
+ },
+ "bischof2004": {
+  "auteurs": [
+   "Bischof M.",
+   "Bassetti C.L."
+  ],
+  "annee": "2004",
+  "titre": "Total dream loss: a distinct neuropsychological dysfunction after bilateral PCA stroke",
+  "revue": "Annals of Neurology",
+  "vol": "56",
+  "pages": "583–586",
+  "doi": "10.1002/ana.20246",
+  "type": "article"
+ },
+ "dresler2012": {
+  "auteurs": [
+   "Dresler M.",
+   "Wehrle R.",
+   "Spoormaker V.I.",
+   "et al."
+  ],
+  "annee": "2012",
+  "titre": "Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep: A combined EEG/fMRI case study",
+  "revue": "Sleep",
+  "vol": "35",
+  "pages": "1017–1020",
+  "doi": "10.5665/sleep.1974",
+  "type": "article"
+ },
+ "filevich2015": {
+  "auteurs": [
+   "Filevich E.",
+   "Dresler M.",
+   "Brick T.R.",
+   "Kühn S."
+  ],
+  "annee": "2015",
+  "titre": "Behavioral/Cognitive Metacognitive Mechanisms Underlying Lucid Dreaming",
+  "revue": "Journal of Neuroscience",
+  "vol": "35",
+  "pages": "1082–1088",
+  "doi": "10.1523/jneurosci.3342-14.2015",
+  "type": "article"
+ },
+ "stumbrys2012": {
+  "auteurs": [
+   "Stumbrys T.",
+   "Erlacher D.",
+   "Schädlich M.",
+   "Schredl M."
+  ],
+  "annee": "2012",
+  "titre": "Induction of lucid dreams: A systematic review of evidence",
+  "revue": "Consciousness and Cognition",
+  "vol": "21",
+  "pages": "1456–1475",
+  "doi": "10.1016/j.concog.2012.07.003",
+  "type": "article"
+ },
+ "tan2023": {
+  "auteurs": [
+   "Tan S.",
+   "Fan J."
+  ],
+  "annee": "2023",
+  "titre": "A systematic review of new empirical data on lucid dream induction techniques",
+  "revue": "Journal of Sleep Research",
+  "vol": "32",
+  "pages": "e13786",
+  "doi": "10.1111/jsr.13786",
+  "type": "article"
+ },
+ "soffer2020": {
+  "auteurs": [
+   "Soffer-Dudek N."
+  ],
+  "annee": "2020",
+  "titre": "Are Lucid Dreams Good for Us? Are We Asking the Right Question? A Call for Caution in Lucid Dream Research",
+  "revue": "Frontiers in Neuroscience",
+  "vol": "13",
+  "pages": "1423",
+  "doi": "10.3389/fnins.2019.01423",
+  "pmc": "PMC6993576",
+  "type": "article"
+ },
+ "vallat2019": {
+  "auteurs": [
+   "Vallat R.",
+   "Ruby P.M."
+  ],
+  "annee": "2019",
+  "titre": "Is It a Good Idea to Cultivate Lucid Dreaming?",
+  "revue": "Frontiers in Psychology",
+  "vol": "10",
+  "pages": "2585",
+  "doi": "10.3389/fpsyg.2019.02585",
+  "pmc": "PMC6874013",
+  "type": "article"
+ },
+ "jalal2013": {
+  "auteurs": [
+   "Jalal B.",
+   "Hinton D.E."
+  ],
+  "annee": "2013",
+  "titre": "Rates and characteristics of sleep paralysis in the general population of Denmark and Egypt",
+  "revue": "Culture, Medicine and Psychiatry",
+  "vol": "37",
+  "pages": "534–548",
+  "doi": "10.1007/s11013-013-9327-x",
+  "type": "article"
+ },
+ "cheyne1999": {
+  "auteurs": [
+   "Cheyne J.A.",
+   "Rueffer S.D.",
+   "Newby-Clark I.R."
+  ],
+  "annee": "1999",
+  "titre": "Hypnagogic and hypnopompic hallucinations during sleep paralysis: Neurological and cultural construction of the night-mare",
+  "revue": "Consciousness and Cognition",
+  "vol": "8",
+  "pages": "319–337",
+  "doi": "10.1006/ccog.1999.0404",
+  "type": "article"
+ },
+ "denis2018": {
+  "auteurs": [
+   "Denis D.",
+   "French C.C.",
+   "Gregory A.M."
+  ],
+  "annee": "2018",
+  "titre": "A systematic review of variables associated with sleep paralysis",
+  "revue": "Sleep Medicine Reviews",
+  "vol": "38",
+  "pages": "141–157",
+  "doi": "10.1016/j.smrv.2017.05.005",
+  "type": "article"
+ },
+ "leclair2010": {
+  "auteurs": [
+   "Leclair-Visonneau L.",
+   "Oudiette D.",
+   "Gaymard B.",
+   "et al."
+  ],
+  "annee": "2010",
+  "titre": "Do the eyes scan dream images during rapid eye movement sleep? Evidence from the rapid eye movement sleep behaviour disorder model",
+  "revue": "Brain",
+  "vol": "133",
+  "pages": "1737–1746",
+  "doi": "10.1093/brain/awq110",
+  "type": "article"
+ },
+ "senzai2022": {
+  "auteurs": [
+   "Senzai Y.",
+   "Scanziani M."
+  ],
+  "annee": "2022",
+  "titre": "A cognitive process occurring during sleep is revealed by rapid eye movements",
+  "revue": "Science",
+  "vol": "377",
+  "pages": "999–1004",
+  "doi": "10.1126/science.abp8852",
+  "type": "article"
+ },
+ "turker2023": {
+  "auteurs": [
+   "Türker B.",
+   "Musat E.M.",
+   "Chabani E.",
+   "et al."
+  ],
+  "annee": "2023",
+  "titre": "Behavioral and brain responses to verbal stimuli reveal transient periods of cognitive integration of the external world during sleep",
+  "revue": "Nature Neuroscience",
+  "vol": "26",
+  "pages": "1981–1993",
+  "doi": "10.1038/s41593-023-01449-7",
+  "pmc": "PMC10620087",
+  "type": "article"
+ },
+ "perogamvros2025": {
+  "auteurs": [
+   "Perogamvros L.",
+   "Rochas V.",
+   "Beau J.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "The cathartic dream: Using a large language model to study a new type of functional dream in healthy and clinical populations",
+  "revue": "Journal of Sleep Research",
+  "vol": "34",
+  "pages": "e70001",
+  "doi": "10.1111/jsr.70001",
+  "pmc": "PMC12592816",
+  "type": "article"
+ },
+ "sterpenich2020": {
+  "auteurs": [
+   "Sterpenich V.",
+   "Perogamvros L.",
+   "Tononi G.",
+   "Schwartz S."
+  ],
+  "annee": "2020",
+  "titre": "Fear in dreams and in wakefulness: Evidence for day/night affective homeostasis",
+  "revue": "Human Brain Mapping",
+  "vol": "41",
+  "pages": "840–850",
+  "doi": "10.1002/hbm.24843",
+  "type": "article"
+ },
+ "walker2009": {
+  "auteurs": [
+   "Walker M.P.",
+   "van der Helm E."
+  ],
+  "annee": "2009",
+  "titre": "Overnight therapy? The role of sleep in emotional brain processing",
+  "revue": "Psychological Bulletin",
+  "vol": "135",
+  "pages": "731–748",
+  "doi": "10.1037/a0016570",
+  "type": "article"
+ },
+ "cartwright1991": {
+  "auteurs": [
+   "Cartwright R."
+  ],
+  "annee": "1991",
+  "titre": "Dreams that work: the relation of dream incorporation to adaptation to stressful events",
+  "revue": "Dreaming",
+  "vol": "1",
+  "pages": "3–9",
+  "doi": "10.1037/h0094312",
+  "type": "article"
+ },
+ "cartwright2006": {
+  "auteurs": [
+   "Cartwright R.",
+   "Agargun M.Y.",
+   "Kirkby J.",
+   "Friedman J.K."
+  ],
+  "annee": "2006",
+  "titre": "Relation of dreams to waking concerns",
+  "revue": "Psychiatry Research",
+  "vol": "141",
+  "pages": "261–270",
+  "doi": "10.1016/j.psychres.2005.05.013",
+  "type": "article"
+ },
+ "valli2009": {
+  "auteurs": [
+   "Valli K.",
+   "Revonsuo A."
+  ],
+  "annee": "2009",
+  "titre": "The threat simulation theory in light of recent empirical evidence: a review",
+  "revue": "American Journal of Psychology",
+  "vol": "122",
+  "pages": "17–38",
+  "doi": "10.2307/27784372",
+  "type": "article"
+ },
+ "tuominen2019": {
+  "auteurs": [
+   "Tuominen J.",
+   "Stenberg T.",
+   "Revonsuo A.",
+   "Valli K."
+  ],
+  "annee": "2019",
+  "titre": "Social contents in dreams: An empirical test of the social simulation theory",
+  "revue": "Consciousness and Cognition",
+  "vol": "69",
+  "pages": "133–145",
+  "doi": "10.1016/j.concog.2019.01.017",
+  "type": "article"
+ },
+ "blagrove2019": {
+  "auteurs": [
+   "Blagrove M.",
+   "Hale S.",
+   "Lockheart J.",
+   "et al."
+  ],
+  "annee": "2019",
+  "titre": "Testing the empathy theory of dreaming: the relationships between dream sharing and trait and state empathy",
+  "revue": "Frontiers in Psychology",
+  "vol": "10",
+  "pages": "1351",
+  "doi": "10.3389/fpsyg.2019.01351",
+  "type": "article"
+ },
+ "edwards2013": {
+  "auteurs": [
+   "Edwards C.L.",
+   "Ruby P.M.",
+   "Malinowski J.E.",
+   "et al."
+  ],
+  "annee": "2013",
+  "titre": "Dreaming and insight",
+  "revue": "Frontiers in Psychology",
+  "vol": "4",
+  "pages": "979",
+  "doi": "10.3389/fpsyg.2013.00979",
+  "pmc": "PMC3872037",
+  "type": "article"
+ },
+ "voss2011": {
+  "auteurs": [
+   "Voss U.",
+   "Tuin I.",
+   "Schermelleh-Engel K.",
+   "Hobson A."
+  ],
+  "annee": "2011",
+  "titre": "Waking and dreaming: Related but structurally independent. Dream reports of congenitally paraplegic and deaf-mute persons",
+  "revue": "Consciousness and Cognition",
+  "vol": "20",
+  "pages": "673–687",
+  "doi": "10.1016/j.concog.2010.10.020",
+  "type": "article"
+ },
+ "saurat2011": {
+  "auteurs": [
+   "Saurat M.T.",
+   "Agbakou M.",
+   "Attigui P.",
+   "et al."
+  ],
+  "annee": "2011",
+  "titre": "Walking dreams in congenital and acquired paraplegia",
+  "revue": "Consciousness and Cognition",
+  "vol": "20",
+  "pages": "1425–1432",
+  "doi": "10.1016/j.concog.2011.05.015",
+  "type": "article"
+ },
+ "bertolo2003": {
+  "auteurs": [
+   "Bértolo H.",
+   "Paiva T.",
+   "Pessoa L.",
+   "et al."
+  ],
+  "annee": "2003",
+  "titre": "Visual dream content, graphical representation and EEG alpha activity in congenitally blind subjects",
+  "revue": "Cognitive Brain Research",
+  "vol": "15",
+  "pages": "277–284",
+  "doi": "10.1016/s0926-6410(02)00199-4",
+  "type": "article"
+ },
+ "zadra1998": {
+  "auteurs": [
+   "Zadra A.L.",
+   "Nielsen T.A.",
+   "Donderi D.C."
+  ],
+  "annee": "1998",
+  "titre": "Prevalence of auditory, olfactory, and gustatory experiences in home dreams",
+  "revue": "Perceptual and Motor Skills",
+  "vol": "87",
+  "pages": "819–826",
+  "doi": "10.2466/pms.1998.87.3.819",
+  "type": "article"
+ },
+ "bekrater2015": {
+  "auteurs": [
+   "Bekrater-Bodmann R.",
+   "Schredl M.",
+   "Diers M.",
+   "et al."
+  ],
+  "annee": "2015",
+  "titre": "Post-Amputation Pain Is Associated with the Recall of an Impaired Body Representation in Dreams—Results from a Nation-Wide Survey on Limb Amputees",
+  "revue": "PLOS ONE",
+  "vol": "10",
+  "pages": "e0119552",
+  "doi": "10.1371/journal.pone.0119552",
+  "pmc": "PMC4350998",
+  "type": "article"
+ },
+ "bekrater2025": {
+  "auteurs": [
+   "Diers M.",
+   "Schredl M.",
+   "Flor H.",
+   "Bekrater-Bodmann R."
+  ],
+  "annee": "2025",
+  "titre": "Body representation in dreams of congenital and early-life amputees",
+  "revue": "Scientific Reports",
+  "vol": "15",
+  "pages": "9919",
+  "doi": "10.1038/s41598-024-83000-7",
+  "pmc": "PMC11929841",
+  "type": "article"
+ },
+ "dennett1976": {
+  "auteurs": [
+   "Dennett D.C."
+  ],
+  "annee": "1976",
+  "titre": "Are dreams experiences?",
+  "revue": "The Philosophical Review",
+  "vol": "85",
+  "pages": "151–171",
+  "doi": "10.2307/2183728",
+  "type": "article"
+ },
+ "peever2017": {
+  "auteurs": [
+   "Peever J.",
+   "Fuller P."
+  ],
+  "annee": "2017",
+  "titre": "The biology of REM sleep",
+  "revue": "Current Biology",
+  "vol": "27",
+  "pages": "R1237–R1248",
+  "doi": "10.1016/j.cub.2017.10.026",
+  "type": "article"
+ },
+ "ohayon2004": {
+  "auteurs": [
+   "Ohayon M.M.",
+   "Carskadon M.A.",
+   "Guilleminault C.",
+   "Vitiello M.V."
+  ],
+  "annee": "2004",
+  "titre": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan",
+  "revue": "Sleep",
+  "vol": "27",
+  "pages": "1255–1273",
+  "doi": "10.1093/sleep/27.7.1255",
+  "type": "article"
+ },
+ "belvedere1971": {
+  "annee": "1971",
+  "titre": "Telepathy and dreams: a failure to replicate",
+  "revue": "Perceptual and Motor Skills",
+  "vol": "33",
+  "pages": "783–789",
+  "auteurs": [
+   "Belvedere E.",
+   "Foulkes D."
+  ],
+  "type": "article"
+ },
+ "picard2023": {
+  "auteurs": [
+   "Picard-Deland C.",
+   "Konkoly K.",
+   "Raider R.",
+   "et al."
+  ],
+  "annee": "2023",
+  "titre": "The memory sources of dreams: serial awakenings across sleep stages and time of night",
+  "revue": "Sleep",
+  "vol": "46",
+  "pages": "zsac292",
+  "doi": "10.1093/sleep/zsac292",
+  "type": "article"
+ },
+ "fosse2003": {
+  "auteurs": [
+   "Fosse M.J.",
+   "Fosse R.",
+   "Hobson J.A.",
+   "Stickgold R.J."
+  ],
+  "annee": "2003",
+  "titre": "Dreaming and episodic memory: A functional dissociation?",
+  "revue": "Journal of Cognitive Neuroscience",
+  "vol": "15",
+  "pages": "1–9",
+  "doi": "10.1162/089892903321107774",
+  "type": "article"
+ },
+ "rechtschaffen1978": {
+  "auteurs": [
+   "Rechtschaffen A."
+  ],
+  "annee": "1978",
+  "titre": "The single-mindedness and isolation of dreams",
+  "revue": "Sleep",
+  "vol": "1",
+  "pages": "97–109",
+  "doi": "10.1093/sleep/1.1.97",
+  "type": "article"
+ },
+ "calkins1893": {
+  "auteurs": [
+   "Calkins M.W."
+  ],
+  "annee": "1893",
+  "titre": "Statistics of dreams",
+  "revue": "American Journal of Psychology",
+  "vol": "5",
+  "pages": "311–343",
+  "doi": "10.2307/1410996",
+  "type": "article"
+ },
+ "schredl2003": {
+  "auteurs": [
+   "Schredl M.",
+   "Hofmann F."
+  ],
+  "annee": "2003",
+  "titre": "Continuity between waking activities and dream activities",
+  "revue": "Consciousness and Cognition",
+  "vol": "12",
+  "pages": "298–308",
+  "doi": "10.1016/s1053-8100(02)00072-7",
+  "type": "article"
+ },
+ "sandman2013": {
+  "auteurs": [
+   "Sandman N.",
+   "Valli K.",
+   "Kronholm E.",
+   "et al."
+  ],
+  "annee": "2013",
+  "titre": "Nightmares: Prevalence among the Finnish general adult population and war veterans during 1972-2007",
+  "revue": "Sleep",
+  "vol": "36",
+  "pages": "1041–1050",
+  "doi": "10.5665/sleep.2806",
+  "type": "article"
+ },
+ "gieselmann2019": {
+  "auteurs": [
+   "Gieselmann A.",
+   "Ait Aoudia M.",
+   "Carr M.",
+   "et al."
+  ],
+  "annee": "2019",
+  "titre": "Aetiology and treatment of nightmare disorder: State of the art and future perspectives",
+  "revue": "Journal of Sleep Research",
+  "vol": "28",
+  "pages": "e12820",
+  "doi": "10.1111/jsr.12820",
+  "pmc": "PMC6850667",
+  "type": "article"
+ },
+ "bolstad2026": {
+  "auteurs": [
+   "Bolstad C.J.",
+   "Bjorvatn B.",
+   "Chan N.Y.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "Prevalence Rates of Frequent Dream Recall and Nightmares by Age, Gender and Sleep Duration in 16 Countries",
+  "revue": "Journal of Sleep Research",
+  "vol": "35",
+  "pages": "e70070",
+  "doi": "10.1111/jsr.70070",
+  "pmc": "PMC12856110",
+  "type": "article"
+ },
+ "otaiku2022": {
+  "auteurs": [
+   "Otaiku A.I."
+  ],
+  "annee": "2022",
+  "titre": "Distressing dreams, cognitive decline, and risk of dementia: A prospective study of three population-based cohorts",
+  "revue": "eClinicalMedicine",
+  "vol": "52",
+  "pages": "101640",
+  "doi": "10.1016/j.eclinm.2022.101640",
+  "type": "article"
+ },
+ "nicolas2020": {
+  "auteurs": [
+   "Nicolas A.",
+   "Ruby P.M."
+  ],
+  "annee": "2020",
+  "titre": "Dreams, Sleep, and Psychotropic Drugs",
+  "revue": "Frontiers in Neurology",
+  "vol": "11",
+  "pages": "507495",
+  "doi": "10.3389/fneur.2020.507495",
+  "pmc": "PMC7674595",
+  "type": "article"
+ },
+ "pagel2003": {
+  "auteurs": [
+   "Pagel J.F.",
+   "Helfter P."
+  ],
+  "annee": "2003",
+  "titre": "Drug induced nightmares–an etiology based review",
+  "revue": "Human Psychopharmacology",
+  "vol": "18",
+  "pages": "59–67",
+  "doi": "10.1002/hup.465",
+  "type": "article"
+ },
+ "tribl2013": {
+  "auteurs": [
+   "Tribl G.G.",
+   "Wetter T.C.",
+   "Schredl M."
+  ],
+  "annee": "2013",
+  "titre": "Dreaming under antidepressants: a systematic review on evidence in depressive patients and healthy volunteers",
+  "revue": "Sleep Medicine Reviews",
+  "vol": "17",
+  "pages": "133–142",
+  "doi": "10.1016/j.smrv.2012.05.001",
+  "type": "article"
+ },
+ "nielsen2015": {
+  "auteurs": [
+   "Nielsen T.",
+   "Powell R.A."
+  ],
+  "annee": "2015",
+  "titre": "Dreams of the Rarebit Fiend: food and diet as instigators of bizarre and disturbing dreams",
+  "revue": "Frontiers in Psychology",
+  "vol": "6",
+  "pages": "47",
+  "doi": "10.3389/fpsyg.2015.00047",
+  "pmc": "PMC4330685",
+  "type": "article"
+ },
+ "nielsen2025": {
+  "auteurs": [
+   "Nielsen T.",
+   "Radke J.",
+   "Picard-Deland C.",
+   "Powell R.A."
+  ],
+  "annee": "2025",
+  "titre": "More dreams of the rarebit fiend: food sensitivity and dietary correlates of sleep and dreaming",
+  "revue": "Frontiers in Psychology",
+  "vol": "16",
+  "pages": "1544475",
+  "doi": "10.3389/fpsyg.2025.1544475",
+  "pmc": "PMC12259596",
+  "type": "article"
+ },
+ "ghibellini2023": {
+  "auteurs": [
+   "Ghibellini R.",
+   "Meier B."
+  ],
+  "annee": "2023",
+  "titre": "The hypnagogic state: a brief update",
+  "revue": "Journal of Sleep Research",
+  "vol": "32",
+  "pages": "e13719",
+  "doi": "10.1111/jsr.13719",
+  "type": "article"
+ },
+ "andrillon2015": {
+  "auteurs": [
+   "Andrillon T.",
+   "Nir Y.",
+   "Cirelli C.",
+   "et al."
+  ],
+  "annee": "2015",
+  "titre": "Single-neuron activity and eye movements during human REM sleep and awake vision",
+  "revue": "Nature Communications",
+  "vol": "6",
+  "pages": "7884",
+  "doi": "10.1038/ncomms8884",
+  "type": "article"
+ },
+ "malinowski2014": {
+  "auteurs": [
+   "Malinowski J.",
+   "Horton C.L."
+  ],
+  "annee": "2014",
+  "titre": "Evidence for the preferential incorporation of emotional waking-life experiences into dreams",
+  "revue": "Dreaming",
+  "vol": "24",
+  "pages": "18–31",
+  "doi": "10.1037/a0036017",
+  "type": "article"
+ },
+ "michalak2026": {
+  "auteurs": [
+   "Michalak A.",
+   "Marzoli D.",
+   "Pietrogiacomi F.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "Immersive NREM2 dreaming preserves subjective sleep depth against declining sleep pressure",
+  "revue": "PLOS Biology",
+  "vol": "24",
+  "pages": "e3003683",
+  "doi": "10.1371/journal.pbio.3003683",
+  "pmc": "PMC13012497",
+  "type": "article"
+ },
+ "cataldi2024": {
+  "auteurs": [
+   "Cataldi J.",
+   "Stephan A.",
+   "Haba-Rubio J.",
+   "Siclari F."
+  ],
+  "annee": "2024",
+  "titre": "Shared EEG correlates between non-REM parasomnia experiences and dreams",
+  "revue": "Nature Communications",
+  "vol": "15",
+  "pages": "3906",
+  "doi": "10.1038/s41467-024-48337-7",
+  "type": "article"
+ },
+ "foulkes1990": {
+  "auteurs": [
+   "Foulkes D.",
+   "Hollifield M.",
+   "Sullivan B.",
+   "et al."
+  ],
+  "annee": "1990",
+  "titre": "REM dreaming and cognitive skills at ages 5-8: a cross-sectional study",
+  "revue": "International Journal of Behavioral Development",
+  "vol": "13",
+  "pages": "447–465",
+  "doi": "10.1177/016502549001300404",
+  "type": "article"
+ },
+ "sandor2015": {
+  "auteurs": [
+   "Sándor P.",
+   "Szakadát S.",
+   "Kertész K.",
+   "Bódizs R."
+  ],
+  "annee": "2015",
+  "titre": "Content analysis of 4 to 8 year-old children's dream reports",
+  "revue": "Frontiers in Psychology",
+  "vol": "6",
+  "pages": "534",
+  "doi": "10.3389/fpsyg.2015.00534",
+  "pmc": "PMC4415323",
+  "type": "article"
+ },
+ "mangiaruga2018": {
+  "auteurs": [
+   "Mangiaruga A.",
+   "Scarpelli S.",
+   "Bartolacci C.",
+   "De Gennaro L."
+  ],
+  "annee": "2018",
+  "titre": "Spotlight on dream recall: the ages of dreams",
+  "revue": "Nature and Science of Sleep",
+  "vol": "10",
+  "pages": "1–12",
+  "doi": "10.2147/nss.s135762",
+  "pmc": "PMC5768288",
+  "type": "article"
+ },
+ "zadra2006": {
+  "auteurs": [
+   "Zadra A.",
+   "Desjardins S.",
+   "Marcotte É."
+  ],
+  "annee": "2006",
+  "titre": "Evolutionary function of Dreams: A test of the threat simulation theory in recurrent Dreams",
+  "revue": "Consciousness and Cognition",
+  "vol": "15",
+  "pages": "450–463",
+  "doi": "10.1016/j.concog.2005.02.002",
+  "type": "article"
+ },
+ "picard2020": {
+  "auteurs": [
+   "Picard-Deland C.",
+   "Pastor M.",
+   "Solomonova E.",
+   "et al."
+  ],
+  "annee": "2020",
+  "titre": "Flying dreams stimulated by an immersive virtual reality task",
+  "revue": "Consciousness and Cognition",
+  "vol": "83",
+  "pages": "102958",
+  "doi": "10.1016/j.concog.2020.102958",
+  "type": "article"
+ },
+ "manger2021": {
+  "auteurs": [
+   "Manger P.R.",
+   "Siegel J.M."
+  ],
+  "annee": "2020",
+  "titre": "Do all mammals dream?",
+  "revue": "Journal of Comparative Neurology",
+  "vol": "528",
+  "pages": "3198–3204",
+  "doi": "10.1002/cne.24860",
+  "pmc": "PMC8211436",
+  "type": "article"
+ },
+ "brooks2012": {
+  "auteurs": [
+   "Brooks P.L.",
+   "Peever J.H."
+  ],
+  "annee": "2012",
+  "titre": "Identification of the transmitter and receptor mechanisms responsible for REM sleep paralysis",
+  "revue": "Journal of Neuroscience",
+  "vol": "32",
+  "pages": "9785–9795",
+  "doi": "10.1523/jneurosci.0482-12.2012",
+  "type": "article"
+ },
+ "jouvet1959": {
+  "type": "article",
+  "auteurs": [
+   "Jouvet M.",
+   "Michel F.",
+   "Courjon J."
+  ],
+  "annee": "1959",
+  "titre": "Sur un stade d'activité électrique cérébrale rapide au cours du sommeil physiologique",
+  "revue": "Comptes rendus des séances de la Société de biologie",
+  "vol": "153",
+  "pages": "1024–1028"
+ },
+ "vaneeden1913": {
+  "type": "article",
+  "auteurs": [
+   "van Eeden F."
+  ],
+  "annee": "1913",
+  "titre": "A study of dreams",
+  "revue": "Proceedings of the Society for Psychical Research",
+  "vol": "26",
+  "pages": "431–461"
+ },
+ "wallace1958": {
+  "type": "article",
+  "auteurs": [
+   "Wallace A.F.C."
+  ],
+  "annee": "1958",
+  "titre": "Dreams and the wishes of the soul: a type of psychoanalytic theory among the seventeenth century Iroquois",
+  "revue": "American Anthropologist",
+  "vol": "60",
+  "pages": "234–248"
+ },
+ "fabre1996": {
+  "type": "article",
+  "auteurs": [
+   "Fabre D."
+  ],
+  "annee": "1996",
+  "titre": "Rêver. Le mot, la chose, l'histoire",
+  "revue": "Terrain",
+  "vol": "26",
+  "pages": "69–82",
+  "doi": "10.4000/terrain.3150"
+ },
+ "sherwood2003": {
+  "type": "article",
+  "auteurs": [
+   "Sherwood S.J.",
+   "Roe C.A."
+  ],
+  "annee": "2003",
+  "titre": "A review of dream ESP studies conducted since the Maimonides dream ESP programme",
+  "revue": "Journal of Consciousness Studies",
+  "vol": "10",
+  "pages": "85–109"
+ },
+ "storm2017": {
+  "type": "article",
+  "auteurs": [
+   "Storm L.",
+   "Sherwood S.J.",
+   "Roe C.A.",
+   "et al."
+  ],
+  "annee": "2017",
+  "titre": "On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966–2016",
+  "revue": "International Journal of Dream Research",
+  "vol": "10",
+  "pages": "120–140"
+ },
+ "watt2014": {
+  "type": "article",
+  "auteurs": [
+   "Watt C.",
+   "Ashley N.",
+   "Gillett J.",
+   "et al."
+  ],
+  "annee": "2014",
+  "titre": "Psychological factors in precognitive dream experiences: the role of paranormal belief, selective recall and propensity to find correspondences",
+  "revue": "International Journal of Dream Research",
+  "vol": "7",
+  "pages": "1–8"
+ },
+ "wotiz1984": {
+  "type": "article",
+  "auteurs": [
+   "Wotiz J.H.",
+   "Rudofsky S."
+  ],
+  "annee": "1984",
+  "titre": "Kekulé's dreams: fact or fiction?",
+  "revue": "Chemistry in Britain",
+  "vol": "20",
+  "pages": "720–723"
+ },
+ "loewi1960": {
+  "type": "article",
+  "auteurs": [
+   "Loewi O."
+  ],
+  "annee": "1960",
+  "titre": "An autobiographic sketch",
+  "revue": "Perspectives in Biology and Medicine",
+  "vol": "4",
+  "pages": "3–25"
+ },
+ "peters2024": {
+  "type": "article",
+  "auteurs": [
+   "Peters E.",
+   "Kummer L.",
+   "Erlacher D."
+  ],
+  "annee": "2024",
+  "titre": "Two-way communication in lucid dreaming using electrical muscle stimulation (EMS)",
+  "revue": "International Journal of Dream Research",
+  "vol": "17",
+  "pages": "215–223"
+ },
+ "konkoly2026b": {
+  "type": "article",
+  "auteurs": [
+   "Konkoly K.R.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "Using real-time reporting to investigate visual experiences in dreams",
+  "revue": "Journal of Cognitive Neuroscience",
+  "vol": "",
+  "pages": "",
+  "pmc": "PMC12829888"
+ },
+ "girardi2024": {
+  "type": "article",
+  "auteurs": [
+   "Cornejo-Plaza M.I.",
+   "Cippitani R.",
+   "Pasquino V."
+  ],
+  "annee": "2024",
+  "titre": "Chilean Supreme Court ruling on the protection of brain activity: neurorights, personal data protection, and neurodata",
+  "revue": "Frontiers in Psychology",
+  "vol": "15",
+  "pages": "1330439",
+  "doi": "10.3389/fpsyg.2024.1330439",
+  "pmc": "PMC10929545"
+ },
+ "domhoff2003senoi": {
+  "type": "article",
+  "auteurs": [
+   "Domhoff G.W."
+  ],
+  "annee": "2003",
+  "titre": "Senoi Dream Theory: Myth, Scientific Method, and the Dreamwork Movement",
+  "revue": "DreamResearch.net",
+  "vol": "",
+  "pages": "",
+  "url": "https://dreams.ucsc.edu/Library/senoi.html"
+ },
+ "tdirem2026": {
+  "type": "article",
+  "auteurs": [
+   "Haar Horowitz A.",
+   "Konkoly K.R.",
+   "Carr M.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "Targeted dream incubation at sleep onset can influence later dream content in REM sleep: a pilot study",
+  "revue": "Frontiers in Sleep",
+  "vol": "5",
+  "pages": "1812535",
+  "doi": "10.3389/frsle.2026.1812535",
+  "pmc": "PMC13341471"
+ },
+ "elce2026": {
+  "type": "article",
+  "auteurs": [
+   "Elce V.",
+   "Bontempi G.",
+   "Scarpelli S.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "Individual traits and experiences predict the content of dreams",
+  "revue": "Communications Psychology",
+  "vol": "4",
+  "pages": "69",
+  "doi": "10.1038/s44271-026-00447-2",
+  "pmc": "PMC13124594"
+ },
+ "cosmic2026": {
+  "type": "article",
+  "auteurs": [
+   "Lipnicki D.M.",
+   "Vella A.S.",
+   "Castro-Costa E.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "Disturbing dreams and dementia incidence across diverse cohort studies: a COSMIC collaboration study",
+  "revue": "Psychiatry and Clinical Neurosciences",
+  "vol": "80",
+  "pages": "566–574",
+  "doi": "10.1111/pcn.70046",
+  "pmc": "PMC13332577"
+ },
+ "bresil2026": {
+  "type": "article",
+  "auteurs": [
+   "da Silva T.O.",
+   "Paiva B.S.R.",
+   "Greyson B.",
+   "et al."
+  ],
+  "annee": "2026",
+  "titre": "End-of-life experiences: a multicenter longitudinal study on characteristics and prevalence in terminally ill patients",
+  "revue": "BMC Palliative Care",
+  "vol": "25",
+  "pages": "310",
+  "doi": "10.1186/s12904-026-02244-4",
+  "pmc": "PMC13678902"
+ },
+ "grossesse2025": {
+  "type": "article",
+  "auteurs": [
+   "Scarpelli S.",
+   "Spinoni M.",
+   "Gorgoni M.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "Dreams and nightmares in early pregnancy: a comparative study with a control group",
+  "revue": "Nature and Science of Sleep",
+  "vol": "17",
+  "pages": "851–864",
+  "doi": "10.2147/NSS.S520737",
+  "pmc": "PMC12075439"
+ },
+ "lara2013": {
+  "type": "article",
+  "auteurs": [
+   "Lara-Carrasco J.",
+   "Simard V.",
+   "Saint-Onge K.",
+   "et al."
+  ],
+  "annee": "2013",
+  "titre": "Maternal representations in the dreams of pregnant women: a prospective comparative study",
+  "revue": "Frontiers in Psychology",
+  "vol": "4",
+  "pages": "551",
+  "doi": "10.3389/fpsyg.2013.00551",
+  "pmc": "PMC3753535"
+ },
+ "abbas2023": {
+  "type": "article",
+  "auteurs": [
+   "Abbas N.H.",
+   "Samson D.R."
+  ],
+  "annee": "2023",
+  "titre": "Dreaming during the COVID-19 pandemic: support for the threat simulation function of dreams",
+  "revue": "Frontiers in Psychology",
+  "vol": "14",
+  "pages": "1124772",
+  "doi": "10.3389/fpsyg.2023.1124772",
+  "pmc": "PMC9939895"
+ },
+ "roesler2025": {
+  "type": "article",
+  "auteurs": [
+   "Roesler C."
+  ],
+  "annee": "2025",
+  "titre": "Jung's theory of dreaming and the findings of empirical and clinical dream research",
+  "revue": "Journal of Analytical Psychology",
+  "vol": "70",
+  "pages": "764–786",
+  "doi": "10.1111/1468-5922.70011",
+  "pmc": "PMC12517111"
+ },
+ "neurodream2026": {
+  "type": "article",
+  "auteurs": [
+   "Hu K.",
+   "Su Z."
+  ],
+  "annee": "2026",
+  "titre": "The neuroscience of dreaming: neural mechanisms, phenomenological characteristics, and proposed functions",
+  "revue": "Frontiers in Human Neuroscience",
+  "vol": "20",
+  "pages": "2008124",
+  "doi": "10.3389/fnhum.2026.2008124",
+  "pmc": "PMC13845967"
+ },
+ "detection2025": {
+  "type": "article",
+  "auteurs": [
+   "Moctezuma L.A.",
+   "Molinas M.",
+   "Abe T."
+  ],
+  "annee": "2025",
+  "titre": "From high- to low-density EEG for automatic classification of dream experiences during stage 2 of NREM",
+  "revue": "Sleep Advances",
+  "vol": "6",
+  "pages": "zpaf066",
+  "doi": "10.1093/sleepadvances/zpaf066",
+  "pmc": "PMC12551450"
+ },
+ "tmrrem2025": {
+  "type": "article",
+  "auteurs": [
+   "Konkoly K.R.",
+   "Morris D.J.",
+   "Cho M.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "Investigating dreams by strategically presenting sounds during REM sleep to reactivate waking experiences",
+  "revue": "Neuropsychologia",
+  "vol": "217",
+  "pages": "109229",
+  "pmc": "PMC12396821"
+ },
+ "mutti2022": {
+  "type": "article",
+  "auteurs": [
+   "Longe O.",
+   "Omodan A.",
+   "Leschziner G.",
+   "et al."
+  ],
+  "annee": "2022",
+  "titre": "Non-REM parasomnias: a scoping review of dreams and dreamlike mentation",
+  "revue": "Croatian Medical Journal",
+  "vol": "63",
+  "pages": "525–535",
+  "doi": "10.3325/cmj.2022.63.525",
+  "pmc": "PMC9837726"
+ },
+ "dreamrecall2025": {
+  "type": "article",
+  "auteurs": [
+   "Lipnicki D.M.",
+   "Valentí M.",
+   "Valeriano-Lorenzo E.",
+   "et al."
+  ],
+  "annee": "2025",
+  "titre": "Poor dream recall associates with Alzheimer's disease biomarkers and dementia risk",
+  "revue": "medRxiv (prépublication)",
+  "vol": "",
+  "pages": "",
+  "doi": "10.1101/2025.09.16.25335946",
+  "pmc": "PMC12458517"
+ },
+ "blagrove2015": {
+  "type": "article",
+  "auteurs": [
+   "Edwards C.L.",
+   "Malinowski J.E.",
+   "McGee S.L.",
+   "et al."
+  ],
+  "annee": "2015",
+  "titre": "Comparing personal insight gains due to consideration of a recent dream and consideration of a recent event using the Ullman and Schredl dream group methods",
+  "revue": "Frontiers in Psychology",
+  "vol": "6",
+  "pages": "831",
+  "doi": "10.3389/fpsyg.2015.00831",
+  "pmc": "PMC4471350"
+ },
+ "akhawayni2012": {
+  "type": "article",
+  "auteurs": [
+   "Golzari S.E.J.",
+   "Khodadoust K.",
+   "Alakbarli F.",
+   "et al."
+  ],
+  "annee": "2012",
+  "titre": "Sleep paralysis in medieval Persia – the Hidayat of Akhawayni (?–983 AD)",
+  "revue": "Neuropsychiatric Disease and Treatment",
+  "vol": "8",
+  "pages": "229–234",
+  "doi": "10.2147/NDT.S28231",
+  "pmc": "PMC3373201"
+ },
+ "sharpless2016": {
+  "type": "article",
+  "auteurs": [
+   "Sharpless B.A."
+  ],
+  "annee": "2016",
+  "titre": "A clinician's guide to recurrent isolated sleep paralysis",
+  "revue": "Neuropsychiatric Disease and Treatment",
+  "vol": "12",
+  "pages": "1761–1767",
+  "doi": "10.2147/NDT.S100307",
+  "pmc": "PMC4958367"
+ },
+ "rebondir2024": {
+  "type": "article",
+  "auteurs": [
+   "Giri B.",
+   "Kinsky N.",
+   "Kaya U.",
+   "et al."
+  ],
+  "annee": "2024",
+  "titre": "Sleep loss diminishes hippocampal reactivation and replay",
+  "revue": "Nature",
+  "vol": "630",
+  "pages": "935–942",
+  "pmc": "PMC11472378"
+ },
+ "freud1900": {
+  "type": "livre",
+  "auteurs": [
+   "Freud S."
+  ],
+  "annee": "1900",
+  "titre": "L'Interprétation du rêve (Die Traumdeutung)",
+  "edition": "Franz Deuticke, Leipzig et Vienne ; parution en novembre 1899, datée 1900"
+ },
+ "jung1944": {
+  "type": "livre",
+  "auteurs": [
+   "Jung C.G."
+  ],
+  "annee": "1944",
+  "titre": "L'Homme à la découverte de son âme",
+  "edition": "Éditions du Mont-Blanc, Genève ; rééd. Albin Michel"
+ },
+ "foulkes1999": {
+  "type": "livre",
+  "auteurs": [
+   "Foulkes D."
+  ],
+  "annee": "1999",
+  "titre": "Children's Dreaming and the Development of Consciousness",
+  "edition": "Harvard University Press"
+ },
+ "domhoff1985": {
+  "type": "livre",
+  "auteurs": [
+   "Domhoff G.W."
+  ],
+  "annee": "1985",
+  "titre": "The Mystique of Dreams: A Search for Utopia through Senoi Dream Theory",
+  "edition": "University of California Press"
+ },
+ "domhoff1996": {
+  "type": "livre",
+  "auteurs": [
+   "Domhoff G.W."
+  ],
+  "annee": "1996",
+  "titre": "Finding Meaning in Dreams: A Quantitative Approach",
+  "edition": "Plenum Press"
+ },
+ "domhoff2022": {
+  "type": "livre",
+  "auteurs": [
+   "Domhoff G.W."
+  ],
+  "annee": "2022",
+  "titre": "The Neurocognitive Theory of Dreaming",
+  "edition": "MIT Press"
+ },
+ "hall1966": {
+  "type": "livre",
+  "auteurs": [
+   "Hall C.S.",
+   "Van de Castle R.L."
+  ],
+  "annee": "1966",
+  "titre": "The Content Analysis of Dreams",
+  "edition": "Appleton-Century-Crofts"
+ },
+ "vandecastle1994": {
+  "type": "livre",
+  "auteurs": [
+   "Van de Castle R.L."
+  ],
+  "annee": "1994",
+  "titre": "Our Dreaming Mind",
+  "edition": "Ballantine Books"
+ },
+ "zadra2021": {
+  "type": "livre",
+  "auteurs": [
+   "Zadra A.",
+   "Stickgold R."
+  ],
+  "annee": "2021",
+  "titre": "When Brains Dream: Exploring the Science and Mystery of Sleep",
+  "edition": "W.W. Norton"
+ },
+ "windt2015": {
+  "type": "livre",
+  "auteurs": [
+   "Windt J.M."
+  ],
+  "annee": "2015",
+  "titre": "Dreaming: A Conceptual Framework for Philosophy of Mind and Empirical Research",
+  "edition": "MIT Press"
+ },
+ "malcolm1959": {
+  "type": "livre",
+  "auteurs": [
+   "Malcolm N."
+  ],
+  "annee": "1959",
+  "titre": "Dreaming",
+  "edition": "Routledge & Kegan Paul"
+ },
+ "flanagan2000": {
+  "type": "livre",
+  "auteurs": [
+   "Flanagan O."
+  ],
+  "annee": "2000",
+  "titre": "Dreaming Souls: Sleep, Dreams, and the Evolution of the Conscious Mind",
+  "edition": "Oxford University Press"
+ },
+ "jouvet1992": {
+  "type": "livre",
+  "auteurs": [
+   "Jouvet M."
+  ],
+  "annee": "1992",
+  "titre": "Le Sommeil et le Rêve",
+  "edition": "Odile Jacob"
+ },
+ "arnulf2014": {
+  "type": "livre",
+  "auteurs": [
+   "Arnulf I."
+  ],
+  "annee": "2014",
+  "titre": "Une fenêtre sur les rêves. Neurologie et pathologies du sommeil",
+  "edition": "Odile Jacob"
+ },
+ "solms1997": {
+  "type": "livre",
+  "auteurs": [
+   "Solms M."
+  ],
+  "annee": "1997",
+  "titre": "The Neuropsychology of Dreams: A Clinico-Anatomical Study",
+  "edition": "Lawrence Erlbaum"
+ },
+ "beradt1966": {
+  "type": "livre",
+  "auteurs": [
+   "Beradt C."
+  ],
+  "annee": "1966",
+  "titre": "Rêver sous le IIIe Reich (Das Dritte Reich des Traums)",
+  "edition": "Nymphenburger, Munich ; trad. fr. Payot, 2002"
+ },
+ "lahire2018": {
+  "type": "livre",
+  "auteurs": [
+   "Lahire B."
+  ],
+  "annee": "2018",
+  "titre": "L'Interprétation sociologique des rêves",
+  "edition": "La Découverte"
+ },
+ "lahire2021": {
+  "type": "livre",
+  "auteurs": [
+   "Lahire B."
+  ],
+  "annee": "2021",
+  "titre": "La Part rêvée. L'interprétation sociologique des rêves, volume 2",
+  "edition": "La Découverte"
+ },
+ "maury1861": {
+  "type": "livre",
+  "auteurs": [
+   "Maury A."
+  ],
+  "annee": "1861",
+  "titre": "Le Sommeil et les Rêves",
+  "edition": "Didier, Paris"
+ },
+ "hervey1867": {
+  "type": "livre",
+  "auteurs": [
+   "Hervey de Saint-Denys L. d'"
+  ],
+  "annee": "1867",
+  "titre": "Les Rêves et les moyens de les diriger",
+  "edition": "Amyot, Paris (sans nom d’auteur)"
+ },
+ "hearne1978": {
+  "type": "thèse",
+  "auteurs": [
+   "Hearne K.M.T."
+  ],
+  "annee": "1978",
+  "titre": "Lucid dreams: an electrophysiological and psychological study",
+  "edition": "Université de Liverpool"
+ },
+ "barrett2001": {
+  "type": "livre",
+  "auteurs": [
+   "Barrett D."
+  ],
+  "annee": "2001",
+  "titre": "The Committee of Sleep",
+  "edition": "Crown"
+ },
+ "hill1996": {
+  "type": "livre",
+  "auteurs": [
+   "Hill C.E."
+  ],
+  "annee": "1996",
+  "titre": "Working with Dreams in Psychotherapy",
+  "edition": "Guilford Press"
+ },
+ "ullman1973": {
+  "type": "livre",
+  "auteurs": [
+   "Ullman M.",
+   "Krippner S.",
+   "Vaughan A."
+  ],
+  "annee": "1973",
+  "titre": "Dream Telepathy",
+  "edition": "Macmillan"
+ },
+ "ullman1996": {
+  "type": "livre",
+  "auteurs": [
+   "Ullman M."
+  ],
+  "annee": "1996",
+  "titre": "Appreciating Dreams: A Group Approach",
+  "edition": "Sage"
+ },
+ "popper1963": {
+  "type": "livre",
+  "auteurs": [
+   "Popper K."
+  ],
+  "annee": "1963",
+  "titre": "Conjectures et Réfutations",
+  "edition": "Routledge & Kegan Paul ; trad. fr. Payot, 1985"
+ },
+ "grunbaum1984": {
+  "type": "livre",
+  "auteurs": [
+   "Grünbaum A."
+  ],
+  "annee": "1984",
+  "titre": "Les Fondements de la psychanalyse. Une critique philosophique",
+  "edition": "University of California Press ; trad. fr. PUF, 1996"
+ },
+ "rocke2010": {
+  "type": "livre",
+  "auteurs": [
+   "Rocke A.J."
+  ],
+  "annee": "2010",
+  "titre": "Image and Reality: Kekulé, Kopp, and the Scientific Imagination",
+  "edition": "University of Chicago Press"
+ },
+ "gordin2004": {
+  "type": "livre",
+  "auteurs": [
+   "Gordin M.D."
+  ],
+  "annee": "2004",
+  "titre": "A Well-Ordered Thing: Dmitrii Mendeleev and the Shadow of the Periodic Table",
+  "edition": "Basic Books"
+ },
+ "ekirch2005": {
+  "type": "livre",
+  "auteurs": [
+   "Ekirch A.R."
+  ],
+  "annee": "2005",
+  "titre": "La Grande Transformation du sommeil (d'après At Day's Close)",
+  "edition": "W.W. Norton ; trad. fr. Amsterdam, 2021"
+ },
+ "breton1924": {
+  "type": "livre",
+  "auteurs": [
+   "Breton A."
+  ],
+  "annee": "1924",
+  "titre": "Manifeste du surréalisme",
+  "edition": "Éditions du Sagittaire"
+ },
+ "bulkeley2008": {
+  "type": "livre",
+  "auteurs": [
+   "Bulkeley K."
+  ],
+  "annee": "2008",
+  "titre": "Dreaming in the World's Religions: A Comparative History",
+  "edition": "New York University Press"
+ },
+ "renberg2017": {
+  "type": "livre",
+  "auteurs": [
+   "Renberg G.H."
+  ],
+  "annee": "2017",
+  "titre": "Where Dreams May Come: Incubation Sanctuaries in the Greco-Roman World",
+  "edition": "Brill"
+ },
+ "harris2009": {
+  "type": "livre",
+  "auteurs": [
+   "Harris W.V."
+  ],
+  "annee": "2009",
+  "titre": "Dreams and Experience in Classical Antiquity",
+  "edition": "Harvard University Press"
+ },
+ "dodds1951": {
+  "type": "livre",
+  "auteurs": [
+   "Dodds E.R."
+  ],
+  "annee": "1951",
+  "titre": "Les Grecs et l'Irrationnel",
+  "edition": "University of California Press ; trad. fr. Aubier, 1965"
+ },
+ "szpakowska2003": {
+  "type": "livre",
+  "auteurs": [
+   "Szpakowska K."
+  ],
+  "annee": "2003",
+  "titre": "Behind Closed Eyes: Dreams and Nightmares in Ancient Egypt",
+  "edition": "Classical Press of Wales"
+ },
+ "lamoreaux2002": {
+  "type": "livre",
+  "auteurs": [
+   "Lamoreaux J.C."
+  ],
+  "annee": "2002",
+  "titre": "The Early Muslim Tradition of Dream Interpretation",
+  "edition": "State University of New York Press"
+ },
+ "legoff1985": {
+  "type": "livre",
+  "auteurs": [
+   "Le Goff J."
+  ],
+  "annee": "1985",
+  "titre": "L'Imaginaire médiéval (« Le christianisme et les rêves, IIe-VIIe siècle »)",
+  "edition": "Gallimard"
+ },
+ "kruger1992": {
+  "type": "livre",
+  "auteurs": [
+   "Kruger S.F."
+  ],
+  "annee": "1992",
+  "titre": "Dreaming in the Middle Ages",
+  "edition": "Cambridge University Press"
+ },
+ "ginzburg1966": {
+  "type": "livre",
+  "auteurs": [
+   "Ginzburg C."
+  ],
+  "annee": "1966",
+  "titre": "Les Batailles nocturnes (I benandanti)",
+  "edition": "Einaudi ; trad. fr. Verdier, 1980"
+ },
+ "tedlock1987": {
+  "type": "livre",
+  "auteurs": [
+   "Tedlock B. (dir.)"
+  ],
+  "annee": "1987",
+  "titre": "Dreaming: Anthropological and Psychological Interpretations",
+  "edition": "Cambridge University Press"
+ },
+ "shulman1999": {
+  "type": "livre",
+  "auteurs": [
+   "Shulman D.",
+   "Stroumsa G.G. (dir.)"
+  ],
+  "annee": "1999",
+  "titre": "Dream Cultures: Explorations in the Comparative History of Dreaming",
+  "edition": "Oxford University Press"
+ },
+ "poirier2005": {
+  "type": "livre",
+  "auteurs": [
+   "Poirier S."
+  ],
+  "annee": "2005",
+  "titre": "A World of Relationships: Itineraries, Dreams, and Events in the Australian Western Desert",
+  "edition": "University of Toronto Press"
+ },
+ "kopenawa2010": {
+  "type": "livre",
+  "auteurs": [
+   "Kopenawa D.",
+   "Albert B."
+  ],
+  "annee": "2010",
+  "titre": "La Chute du ciel. Paroles d'un chaman yanomami",
+  "edition": "Plon"
+ },
+ "descola1993": {
+  "type": "livre",
+  "auteurs": [
+   "Descola P."
+  ],
+  "annee": "1993",
+  "titre": "Les Lances du crépuscule. Relations jivaros, haute Amazonie",
+  "edition": "Plon"
+ },
+ "dentan1968": {
+  "type": "livre",
+  "auteurs": [
+   "Dentan R.K."
+  ],
+  "annee": "1968",
+  "titre": "The Semai: A Nonviolent People of Malaya",
+  "edition": "Holt, Rinehart and Winston"
+ },
+ "wangyal1998": {
+  "type": "livre",
+  "auteurs": [
+   "Wangyal Rinpoche T."
+  ],
+  "annee": "1998",
+  "titre": "Yogas tibétains du rêve et du sommeil",
+  "edition": "Snow Lion ; trad. fr. Claire Lumière"
+ },
+ "dsm5tr": {
+  "type": "référentiel",
+  "auteurs": [
+   "American Psychiatric Association"
+  ],
+  "annee": "2022",
+  "titre": "DSM-5-TR. Manuel diagnostique et statistique des troubles mentaux",
+  "edition": "American Psychiatric Association Publishing"
+ },
+ "icsd3": {
+  "type": "référentiel",
+  "auteurs": [
+   "American Academy of Sleep Medicine"
+  ],
+  "annee": "2023",
+  "titre": "International Classification of Sleep Disorders, 3e édition, texte révisé (ICSD-3-TR)",
+  "edition": "AASM"
+ },
+ "laberge1990": {
+  "type": "livre",
+  "auteurs": [
+   "LaBerge S.",
+   "Rheingold H."
+  ],
+  "annee": "1990",
+  "titre": "Exploring the World of Lucid Dreaming",
+  "edition": "Ballantine Books"
+ },
+ "hobson1988": {
+  "type": "livre",
+  "auteurs": [
+   "Hobson J.A."
+  ],
+  "annee": "1988",
+  "titre": "Le Cerveau rêvant (The Dreaming Brain)",
+  "edition": "Basic Books ; trad. fr. Gallimard, 1992"
+ },
+ "gilgamesh": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Anonyme"
+  ],
+  "annee": "IIe–Ier millénaire av. J.-C.",
+  "titre": "L'Épopée de Gilgamesh",
+  "edition": "trad. fr. Jean Bottéro, Gallimard, 1992"
+ },
+ "chesterbeatty": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Anonyme"
+  ],
+  "annee": "vers 1220 av. J.-C.",
+  "titre": "Papyrus Chester Beatty III, recto : Livre des rêves",
+  "edition": "British Museum, EA 10683",
+  "url": "https://www.britishmuseum.org/collection/object/Y_EA10683-1"
+ },
+ "homere": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Homère"
+  ],
+  "annee": "VIIIe siècle av. J.-C.",
+  "titre": "Odyssée, XIX, 560-569 (les portes de corne et d’ivoire)",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "hippocrate": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Corpus hippocratique"
+  ],
+  "annee": "vers 400 av. J.-C.",
+  "titre": "Du régime, livre IV",
+  "edition": "éd. et trad. R. Joly, Les Belles Lettres, CUF"
+ },
+ "platon": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Platon"
+  ],
+  "annee": "IVe siècle av. J.-C.",
+  "titre": "La République, IX, 571c-572b",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "aristote": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Aristote"
+  ],
+  "annee": "IVe siècle av. J.-C.",
+  "titre": "Des rêves ; De la divination dans le sommeil (Petits Traités d’histoire naturelle)",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "ciceron": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Cicéron"
+  ],
+  "annee": "44 av. J.-C.",
+  "titre": "De la divination, II",
+  "edition": "Les Belles Lettres"
+ },
+ "artemidore": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Artémidore de Daldis"
+  ],
+  "annee": "IIe siècle",
+  "titre": "La Clef des songes (Onirocritique)",
+  "edition": "trad. fr. A.-J. Festugière, Vrin, 1975"
+ },
+ "macrobe": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Macrobe"
+  ],
+  "annee": "Ve siècle",
+  "titre": "Commentaire au Songe de Scipion, I, 3",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "augustin": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Augustin"
+  ],
+  "annee": "vers 400",
+  "titre": "Confessions, X, 30",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "bible": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Bible"
+  ],
+  "annee": "—",
+  "titre": "Genèse 28, 37, 40-41 ; Nombres 12 ; Deutéronome 13 ; Daniel 2 et 4 ; Matthieu 1-2",
+  "edition": "éditions diverses"
+ },
+ "talmud": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Talmud de Babylone"
+  ],
+  "annee": "VIe siècle (rédaction)",
+  "titre": "Traité Berakhot, 55a-57b",
+  "edition": "texte en ligne sur Sefaria",
+  "url": "https://www.sefaria.org/Berakhot.55a"
+ },
+ "coran": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Coran"
+  ],
+  "annee": "VIIe siècle",
+  "titre": "Sourate 12, Joseph (Yûsuf)",
+  "edition": "éditions diverses"
+ },
+ "zhuangzi": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Zhuangzi"
+  ],
+  "annee": "IVe–IIIe siècle av. J.-C.",
+  "titre": "Zhuangzi, chapitre 2",
+  "edition": "trad. fr. J. Levi, Encyclopédie des nuisances, 2006"
+ },
+ "mandukya": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Anonyme"
+  ],
+  "annee": "première moitié du Ier millénaire ?",
+  "titre": "Māṇḍūkya Upaniṣad",
+  "edition": "éditions diverses"
+ },
+ "descartes1641": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Descartes R."
+  ],
+  "annee": "1641",
+  "titre": "Méditations métaphysiques, première Méditation",
+  "edition": "éditions diverses"
+ },
+ "baillet1691": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Baillet A."
+  ],
+  "annee": "1691",
+  "titre": "La Vie de Monsieur Descartes (récit des trois songes de novembre 1619)",
+  "edition": "Daniel Horthemels, Paris"
+ },
+ "gudea": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Gudea de Lagash"
+  ],
+  "annee": "vers 2120 av. J.-C.",
+  "titre": "Cylindres de Gudéa (construction du temple de Ningirsu)",
+  "edition": "Musée du Louvre, MNB 1511 et 1512"
+ },
+ "iliade": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Homère"
+  ],
+  "annee": "VIIIe siècle av. J.-C.",
+  "titre": "Iliade, II, 1-40 (le songe trompeur envoyé à Agamemnon)",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "herodote": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Hérodote"
+  ],
+  "annee": "Ve siècle av. J.-C.",
+  "titre": "Histoires, VII, 12-18 (les songes de Xerxès)",
+  "edition": "Les Belles Lettres, CUF"
+ },
+ "brihad": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Anonyme"
+  ],
+  "annee": "VIIe–VIe siècle av. J.-C. ?",
+  "titre": "Bṛhadāraṇyaka Upaniṣad, IV, 3",
+  "edition": "éditions diverses"
+ },
+ "entretiens": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Confucius (disciples de)"
+  ],
+  "annee": "Ve–IIIe siècle av. J.-C.",
+  "titre": "Entretiens, VII, 5",
+  "edition": "éditions diverses"
+ },
+ "gregoire": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Grégoire le Grand"
+  ],
+  "annee": "vers 593",
+  "titre": "Dialogues, IV, 50",
+  "edition": "Sources chrétiennes, Cerf"
+ },
+ "relations": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Jésuites de la Nouvelle-France"
+  ],
+  "annee": "1632–1672",
+  "titre": "Relations des jésuites (Brébeuf, Ragueneau)",
+  "edition": "éditions diverses"
+ },
+ "nerval1855": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Nerval G. de"
+  ],
+  "annee": "1855",
+  "titre": "Aurélia ou le Rêve et la Vie",
+  "edition": "Revue de Paris"
+ },
+ "calderon": {
+  "type": "texte ancien",
+  "auteurs": [
+   "Calderón de la Barca P."
+  ],
+  "annee": "1635",
+  "titre": "La vie est un songe",
+  "edition": "éditions diverses"
+ },
+ "perec1973": {
+  "type": "œuvre",
+  "auteurs": [
+   "Perec G."
+  ],
+  "annee": "1973",
+  "titre": "La Boutique obscure. 124 rêves",
+  "edition": "Denoël"
+ },
+ "michaux1969": {
+  "type": "œuvre",
+  "auteurs": [
+   "Michaux H."
+  ],
+  "annee": "1969",
+  "titre": "Façons d'endormi, façons d'éveillé",
+  "edition": "Gallimard"
+ },
+ "yourcenar1938": {
+  "type": "œuvre",
+  "auteurs": [
+   "Yourcenar M."
+  ],
+  "annee": "1938",
+  "titre": "Les Songes et les Sorts",
+  "edition": "Grasset"
+ },
+ "densmore1929": {
+  "type": "livre",
+  "auteurs": [
+   "Densmore F."
+  ],
+  "annee": "1929",
+  "titre": "Chippewa Customs",
+  "edition": "Smithsonian Institution, Bureau of American Ethnology, Bulletin 86"
+ },
+ "stanner1956": {
+  "type": "livre",
+  "auteurs": [
+   "Stanner W.E.H."
+  ],
+  "annee": "1956",
+  "titre": "The Dreaming",
+  "edition": "dans Australian Signpost, T.A.G. Hungerford (dir.), Melbourne"
+ },
+ "bergson1901": {
+  "type": "livre",
+  "auteurs": [
+   "Bergson H."
+  ],
+  "annee": "1901",
+  "titre": "Le rêve (conférence), repris dans L'Énergie spirituelle",
+  "edition": "Alcan, 1919"
+ },
+ "sartre1940": {
+  "type": "livre",
+  "auteurs": [
+   "Sartre J.-P."
+  ],
+  "annee": "1940",
+  "titre": "L'Imaginaire",
+  "edition": "Gallimard"
+ },
+ "halbwachs1925": {
+  "type": "livre",
+  "auteurs": [
+   "Halbwachs M."
+  ],
+  "annee": "1925",
+  "titre": "Les Cadres sociaux de la mémoire",
+  "edition": "Alcan"
+ },
+ "bastide1972": {
+  "type": "livre",
+  "auteurs": [
+   "Bastide R."
+  ],
+  "annee": "1972",
+  "titre": "Le Rêve, la Transe et la Folie",
+  "edition": "Flammarion"
+ },
+ "kawai1992": {
+  "type": "livre",
+  "auteurs": [
+   "Kawai H."
+  ],
+  "annee": "1992",
+  "titre": "The Buddhist Priest Myōe: A Life of Dreams",
+  "edition": "Lapis Press"
+ },
+ "strickmann1996": {
+  "type": "livre",
+  "auteurs": [
+   "Strickmann M."
+  ],
+  "annee": "1996",
+  "titre": "Mantras et mandarins. Le bouddhisme tantrique en Chine (sur les rêves en Asie)",
+  "edition": "Gallimard"
+ },
+ "unesco2025": {
+  "type": "norme",
+  "auteurs": [
+   "UNESCO"
+  ],
+  "annee": "2025",
+  "titre": "Recommandation sur l'éthique des neurotechnologies",
+  "edition": "Conférence générale, 43e session, novembre 2025",
+  "url": "https://unesdoc.unesco.org/ark:/48223/pf0000393395"
+ },
+ "aiact2024": {
+  "type": "norme",
+  "auteurs": [
+   "Union européenne"
+  ],
+  "annee": "2024",
+  "titre": "Règlement (UE) 2024/1689 sur l'intelligence artificielle, article 5",
+  "edition": "Journal officiel de l’Union européenne"
+ },
+ "lettre2021": {
+  "type": "lettre ouverte",
+  "auteurs": [
+   "Stickgold R.",
+   "Zadra A.",
+   "Haar A."
+  ],
+  "annee": "2021",
+  "titre": "Advertising in Dreams is Coming: Now What? (lettre ouverte)",
+  "edition": "juin 2021"
+ },
+ "normesucsc": {
+  "type": "données",
+  "auteurs": [
+   "Domhoff G.W.",
+   "Schneider A."
+  ],
+  "annee": "s. d.",
+  "titre": "The Hall and Van de Castle Norms (tableau des normes)",
+  "edition": "Université de Californie à Santa Cruz",
+  "url": "https://dreams.ucsc.edu/Norms/main.html"
+ },
+ "dreambank": {
+  "type": "données",
+  "auteurs": [
+   "Schneider A.",
+   "Domhoff G.W."
+  ],
+  "annee": "depuis 1999",
+  "titre": "DreamBank",
+  "edition": "Université de Californie à Santa Cruz",
+  "url": "https://www.dreambank.net"
+ },
+ "scarpelli2026": {
+  "type": "article",
+  "auteurs": [
+   "Scarpelli S."
+  ],
+  "annee": "2026",
+  "titre": "Emotional regulation or just continuity? The functional role of dreaming",
+  "revue": "Sleep",
+  "vol": "49",
+  "pages": "",
+  "doi": "10.1093/sleep/zsaf375",
+  "pmc": "PMC13163159"
+ },
+ "ruby2013": {
+  "type": "article",
+  "auteurs": [
+   "Ruby P.",
+   "Blochet C.",
+   "Eichenlaub J.-B.",
+   "et al."
+  ],
+  "annee": "2013",
+  "titre": "Alpha reactivity to first names differs in subjects with high and low dream recall frequency",
+  "revue": "Frontiers in Psychology",
+  "vol": "4",
+  "pages": "419",
+  "doi": "10.3389/fpsyg.2013.00419",
+  "pmc": "PMC3743036"
+ },
+ "boyce2016": {
+  "type": "article",
+  "auteurs": [
+   "Boyce R.",
+   "Glasgow S.D.",
+   "Williams S.",
+   "Adamantidis A."
+  ],
+  "annee": "2016",
+  "titre": "Causal evidence for the role of REM sleep theta rhythm in contextual memory consolidation",
+  "revue": "Science",
+  "vol": "352",
+  "pages": "812–816",
+  "doi": "10.1126/science.aad5252"
+ },
+ "schredl2009": {
+  "type": "article",
+  "auteurs": [
+   "Schredl M.",
+   "Atanasova D.",
+   "Hörmann K.",
+   "et al."
+  ],
+  "annee": "2009",
+  "titre": "Information processing during sleep: The effect of olfactory stimuli on dream content and dream emotions",
+  "revue": "Journal of Sleep Research",
+  "vol": "18",
+  "pages": "285–290",
+  "doi": "10.1111/j.1365-2869.2009.00737.x"
+ },
+ "hu2020": {
+  "type": "article",
+  "auteurs": [
+   "Hu X.",
+   "Cheng L.Y.",
+   "Chiu M.H.",
+   "Paller K.A."
+  ],
+  "annee": "2020",
+  "titre": "Promoting memory consolidation during sleep: A meta-analysis of targeted memory reactivation",
+  "revue": "Psychological Bulletin",
+  "vol": "146",
+  "pages": "218–244",
+  "doi": "10.1037/bul0000223"
+ },
+ "kouider2014": {
+  "type": "article",
+  "auteurs": [
+   "Kouider S.",
+   "Andrillon T.",
+   "Barbosa L.S.",
+   "et al."
+  ],
+  "annee": "2014",
+  "titre": "Inducing task-relevant responses to speech in the sleeping brain",
+  "revue": "Current Biology",
+  "vol": "24",
+  "pages": "2208–2214",
+  "doi": "10.1016/j.cub.2014.08.016"
+ },
+ "andrillon2016": {
+  "type": "article",
+  "auteurs": [
+   "Andrillon T.",
+   "Poulsen A.T.",
+   "Hansen L.K.",
+   "et al."
+  ],
+  "annee": "2016",
+  "titre": "Neural markers of responsiveness to the environment in human sleep",
+  "revue": "Journal of Neuroscience",
+  "vol": "36",
+  "pages": "6583–6596",
+  "doi": "10.1523/jneurosci.0902-16.2016"
+ },
+ "griffith1958": {
+  "type": "article",
+  "auteurs": [
+   "Griffith R.",
+   "Miyago O.",
+   "Tago A."
+  ],
+  "annee": "1958",
+  "titre": "The universality of typical dreams: Japanese vs. Americans",
+  "revue": "Am. Anthropol",
+  "vol": "60",
+  "pages": "1173–1179",
+  "doi": "10.1525/aa.1958.60.6.02a00110"
+ },
+ "schredl1998": {
+  "type": "article",
+  "auteurs": [
+   "Schredl M.",
+   "Doll E."
+  ],
+  "annee": "1998",
+  "titre": "Emotions in diary dreams",
+  "revue": "Conscious. Cogn",
+  "vol": "7",
+  "pages": "634–646",
+  "doi": "10.1006/ccog.1998.0356"
+ },
+ "domhoff2008b": {
+  "type": "article",
+  "auteurs": [
+   "Domhoff G.W.",
+   "Schneider A."
+  ],
+  "annee": "2008",
+  "titre": "Similarities and differences in dream content at the cross-cultural, gender, and individual levels",
+  "revue": "Conscious. Cogn",
+  "vol": "17",
+  "pages": "1257–1265",
+  "doi": "10.1016/j.concog.2008.08.005"
+ },
+ "domhoff2018": {
+  "type": "article",
+  "auteurs": [
+   "Domhoff G.W.",
+   "Schneider A."
+  ],
+  "annee": "2018",
+  "titre": "Are Dreams social simulations? Or are they enactments of conceptions and personal concerns? An empirical and theoretical comparison of two dream theories",
+  "revue": "Dreaming",
+  "vol": "28",
+  "pages": "1–23",
+  "doi": "10.1037/drm0000080"
+ },
+ "zadra2006t": {
+  "type": "article",
+  "auteurs": [
+   "Zadra A.",
+   "Desjardins S.",
+   "Marcotte É."
+  ],
+  "annee": "2006",
+  "titre": "Evolutionary function of Dreams: A test of the threat simulation theory in recurrent Dreams",
+  "revue": "Conscious. Cogn",
+  "vol": "15",
+  "pages": "450–463",
+  "doi": "10.1016/j.concog.2005.02.002"
+ },
+ "vanderhelm2011": {
+  "type": "article",
+  "auteurs": [
+   "van der Helm E.",
+   "Yao J.",
+   "Dutt S.",
+   "et al."
+  ],
+  "annee": "2011",
+  "titre": "REM sleep depotentiates amygdala activity to previous emotional experiences",
+  "revue": "Current Biology",
+  "vol": "21",
+  "pages": "2029–2032",
+  "doi": "10.1016/j.cub.2011.10.052"
+ },
+ "tononi2014": {
+  "type": "article",
+  "auteurs": [
+   "Tononi G.",
+   "Cirelli C."
+  ],
+  "annee": "2014",
+  "titre": "Sleep and the Price of Plasticity: From Synaptic and Cellular Homeostasis to Memory Consolidation and Integration",
+  "revue": "Neuron",
+  "vol": "81",
+  "pages": "12–34",
+  "doi": "10.1016/j.neuron.2013.12.025"
+ },
+ "valli2005": {
+  "type": "article",
+  "auteurs": [
+   "Valli K.",
+   "Revonsuo A.",
+   "Pälkäs O.",
+   "et al."
+  ],
+  "annee": "2005",
+  "titre": "The threat simulation theory of the evolutionary function of dreaming: eidence from dreams of traumatized children",
+  "revue": "Conscious. Cogn",
+  "vol": "14",
+  "pages": "188–218",
+  "doi": "10.1016/s1053-8100(03)00019-9"
+ },
+ "wright2014": {
+  "type": "article",
+  "auteurs": [
+   "Wright S.T.",
+   "Kerr C.W.",
+   "Doroszczuk N.M.",
+   "et al."
+  ],
+  "annee": "2014",
+  "titre": "The impact of dreams of the deceased on bereavement: a survey of hospice caregivers",
+  "revue": "Am. J. Hosp. Palliat. Med",
+  "vol": "31",
+  "pages": "132–138",
+  "doi": "10.1177/1049909113479201"
+ },
+ "castelnovo2021": {
+  "type": "article",
+  "auteurs": [
+   "Castelnovo A.",
+   "Loddo G.",
+   "Provini F.",
+   "et al."
+  ],
+  "annee": "2021",
+  "titre": "Mental activity during episodes of sleepwalking, night terrors or Confusional arousals: Differences between children and adults",
+  "revue": "Nature and Science of Sleep",
+  "vol": "13",
+  "pages": "829–840",
+  "doi": "10.2147/nss.s309868"
+ },
+ "hinton2013": {
+  "type": "article",
+  "auteurs": [
+   "Hinton D.E.",
+   "Field N.P.",
+   "Nickerson A.",
+   "et al."
+  ],
+  "annee": "2013",
+  "titre": "Dreams of the dead among Cambodian refugees: frequency, phenomenology, and relationship to complicated grief and posttraumatic stress disorder",
+  "revue": "Death Stud",
+  "vol": "37",
+  "pages": "750–767",
+  "doi": "10.1080/07481187.2012.692457"
+ },
+ "sabourin2018": {
+  "type": "article",
+  "auteurs": [
+   "Sabourin C.",
+   "Robidoux R.",
+   "Pérusse A.",
+   "De Koninck J."
+  ],
+  "annee": "2018",
+  "titre": "Dream content in pregnancy and post-partum: refined exploration of continuity between waking and dreaming",
+  "revue": "Dreaming",
+  "vol": "28",
+  "pages": "122–139",
+  "doi": "10.1037/drm0000070"
+ },
+ "perogamvros2012": {
+  "type": "article",
+  "auteurs": [
+   "Perogamvros L.",
+   "Schwartz S."
+  ],
+  "annee": "2012",
+  "titre": "The roles of the reward system in sleep and dreaming",
+  "revue": "Neurosci. Biobehav. Rev",
+  "vol": "36",
+  "pages": "1934–1951",
+  "doi": "10.1016/j.neubiorev.2012.05.010"
+ },
+ "sandman2017": {
+  "type": "article",
+  "auteurs": [
+   "Sandman N.",
+   "Valli K.",
+   "Kronholm E.",
+   "et al."
+  ],
+  "annee": "2017",
+  "titre": "Nightmares as predictors of suicide: An extension study including war veterans",
+  "revue": "Scientific Reports",
+  "vol": "7",
+  "pages": "44756",
+  "doi": "10.1038/srep44756"
+ },
+ "lejoyeux2022": {
+  "type": "article",
+  "auteurs": [
+   "Lejoyeux M.",
+   "Maruani J.",
+   "Geoffroy P.A.",
+   "et al."
+  ],
+  "annee": "2022",
+  "titre": "Bad dreams and nightmares preceding suicidal behaviors",
+  "revue": "J Clin Psychiatry",
+  "vol": "84",
+  "pages": "22m14448",
+  "doi": "10.4088/jcp.22m14448"
+ },
+ "noreika2010": {
+  "type": "article",
+  "auteurs": [
+   "Noreika V.",
+   "Valli K.",
+   "Markkula J.",
+   "et al."
+  ],
+  "annee": "2010",
+  "titre": "Dream bizarreness and waking thought in schizophrenia",
+  "revue": "Psychiatry Res",
+  "vol": "178",
+  "pages": "562–564",
+  "doi": "10.1016/j.psychres.2010.04.034"
+ },
+ "lusignan2009": {
+  "type": "article",
+  "auteurs": [
+   "Lusignan F.A.",
+   "Zadra A.",
+   "Dubuc M.J.",
+   "et al."
+  ],
+  "annee": "2009",
+  "titre": "Dream content in chronically-treated persons with schizophrenia",
+  "revue": "Schizophr Res",
+  "vol": "112",
+  "pages": "164–73",
+  "doi": "10.1016/j.schres.2009.03.032"
+ },
+ "arnulf2017": {
+  "type": "article",
+  "auteurs": [
+   "Arnulf I.",
+   "Uguccioni G.",
+   "Gay F.",
+   "et al."
+  ],
+  "annee": "2017",
+  "titre": "What Does the Sleeping Brain Say? Syntax and Semantics of Sleep Talking in Healthy Subjects and in Parasomnia Patients",
+  "revue": "Sleep",
+  "vol": "40",
+  "pages": "",
+  "doi": "10.1093/sleep/zsx159"
+ },
+ "dodet2015": {
+  "type": "article",
+  "auteurs": [
+   "Dodet P.",
+   "Chavez M.",
+   "Leu-Semenescu S.",
+   "et al."
+  ],
+  "annee": "2015",
+  "titre": "Lucid dreaming in narcolepsy",
+  "revue": "Sleep",
+  "vol": "38",
+  "pages": "487–497",
+  "doi": "10.5665/sleep.4516"
+ },
+ "oppenheim1956": {
+  "type": "article",
+  "auteurs": [
+   "Oppenheim A.L."
+  ],
+  "annee": "1956",
+  "titre": "The interpretation of dreams in the ancient Near East, with a translation of an Assyrian dream-book",
+  "revue": "Transactions of the American Philosophical Society",
+  "vol": "46",
+  "pages": "179–373",
+  "doi": "10.2307/1005761"
+ },
+ "lacan1966": {
+  "type": "livre",
+  "auteurs": [
+   "Lacan J."
+  ],
+  "annee": "1966",
+  "titre": "Écrits",
+  "edition": "Seuil"
+ },
+ "ricoeur1965": {
+  "type": "livre",
+  "auteurs": [
+   "Ricœur P."
+  ],
+  "annee": "1965",
+  "titre": "De l'interprétation. Essai sur Freud",
+  "edition": "Seuil"
+ }
+}
