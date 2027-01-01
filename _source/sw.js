@@ -1,6 +1,6 @@
 // Lecture hors connexion : réseau d'abord pour les pages, copie locale d'abord pour le reste.
 const V = 'reves-__VERSION__';
-const BASE = ['./', 'index.html', 'encyclopedie.html', '404.html', 'outils/carnet.html', 'apropos/aide.html'];
+const BASE = ['./', 'index.html', 'encyclopedie.html', '404.html', 'outils/carnet.html', 'apropos/aide.html', ...__FICHIERS__];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('reves-') && k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {

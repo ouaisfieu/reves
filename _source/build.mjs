@@ -32,7 +32,7 @@ function typoTexte(t) {
     .replace(/ ([;!?])/g, `${FINE}$1`).replace(/ :/g, `${INSEC}:`)
     .replace(/(\d) (?=\d{3}(?!\d))/g, `$1${INSEC}`)
     .replace(/(\d) (%|€|h\b|min\b|mg\b|ans\b|hertz\b)/g, `$1${INSEC}$2`).replace(/(\d) h (\d\d)/g, `$1 h${INSEC}$2`)
-    .replace(/\b([XVI]+)(er|e)\b(?=[\s,.;)’-]|$|\u00a0|\u202f)/g, (m, r, s) => (/^(X{0,3})(IX|IV|V?I{0,3})$/.test(r) ? `${r}<sup>${s}</sup>` : m))
+    .replace(/\b([XVI]+)(er|e)\b(?=[\s,.;)’–-]|$|\u00a0|\u202f)/g, (m, r, s) => (/^(X{0,3})(IX|IV|V?I{0,3})$/.test(r) ? `${r}<sup>${s}</sup>` : m))
     .replace(/ (av\. J\.-C\.)/g, `${INSEC}av.${INSEC}J.-C.`);
 }
 function typoHtml(html) {
@@ -132,7 +132,7 @@ function bandeNuit(racine, partie, slug) {
   const i = ARTICLES.findIndex((a) => a.slug === slug);
   let x = null;
   if (partie) { const dans = ARTICLES.filter((a) => a.partie === partie); x = (partie - 1 + (dans.findIndex((a) => a.slug === slug) + 0.5) / dans.length) * 60; }
-  return `<nav class="bande" aria-label="Les huit parties, heure par heure"><svg viewBox="0 -6 480 92" preserveAspectRatio="none" aria-hidden="true"><path d="${trace(20)}"/></svg>${PARTIES.map((p) => `<a href="${racine}encyclopedie.html#partie-${p.n}" data-partie="${p.n}"${p.n === partie ? ' aria-current="true"' : ''}><span>${HEURES[p.n - 1]}</span><em>${p.titre}</em></a>`).join('')}${x !== null ? `<i style="left:${(x / 480 * 100).toFixed(2)}%"></i>` : ''}</nav>`;
+  return `<nav class="bande" aria-label="Les huit parties, heure par heure"><svg viewBox="0 -6 480 92" preserveAspectRatio="none" aria-hidden="true"><path d="${trace(20)}"/></svg>${PARTIES.map((p) => `<a href="${racine}encyclopedie.html#partie-${p.n}" data-partie="${p.n}"${p.n === partie ? ' aria-current="true"' : ''}><span>${HEURES[p.n - 1]}</span><em>${p.titre}</em></a>`).join('')}${x !== null ? `<i style="--x:${(x / 480).toFixed(4)}"></i>` : ''}</nav>`;
 }
 function page({ chemin, titre, description, corps, partie, slug, section, scripts = [], jsonld, classe = '', type = 'website' }) {
   const prof = chemin.split('/').length - 1, racine = '../'.repeat(prof);
@@ -273,10 +273,10 @@ page({ chemin: 'reperes/oeuvres.html', titre: 'Œuvres', section: 'reperes', des
   corps: `<div class="large"><header class="page-tete"><h1>Œuvres</h1><p class="chapo">Une sélection, avec ce qu'elle a d'arbitraire. On a gardé les œuvres où le rêve est la matière, et laissé celles où il sert d'excuse.</p></header>${[...new Set(oeuvres.map((o) => o[0]))].map((c) => `<section class="oeuvres"><h2 id="${ancre(c)}">${c}</h2><ul>${oeuvres.filter((o) => o[0] === c).map(([, t, a, d, x]) => `<li><cite>${t}</cite><span>${a}, ${d}</span><p>${x}</p></li>`).join('')}</ul></section>`).join('')}<p>Pour le contexte : ${art('arts-litterature', 'Écrire et peindre le rêve')} et ${art('cinema', 'Le cinéma, machine à rêves')}.</p></div>` });
 
 const genreBib = (r) => (r.type === 'article' ? 'article' : r.type === 'texte ancien' ? 'ancien' : r.type === 'livre' || r.type === 'œuvre' || r.type === 'thèse' ? 'livre' : 'autre');
-const cles = Object.keys(BIB).filter((k) => CITES[k] || NOTES[k] || refsIdees.includes(k)).sort((a, b) => plat(BIB[a].auteurs[0]).localeCompare(plat(BIB[b].auteurs[0]), 'fr') || String(BIB[a].annee).localeCompare(String(BIB[b].annee)));
+const cles = Object.keys(BIB).sort((a, b) => plat(BIB[a].auteurs[0]).localeCompare(plat(BIB[b].auteurs[0]), 'fr') || String(BIB[a].annee).localeCompare(String(BIB[b].annee)));
 cles.forEach((k) => indexer(`reperes/bibliographie.html#${k}`, BIB[k].titre, court(k), NOTES[k] || BIB[k].revue || BIB[k].edition || '', 'Référence'));
 page({ chemin: 'reperes/bibliographie.html', titre: 'Bibliographie', section: 'reperes', description: `${cles.length} références sur les rêves : articles scientifiques, livres, textes anciens, avec des notes de lecture.`,
-  corps: `<div class="large"><header class="page-tete"><h1>Bibliographie</h1><p class="chapo">${cles.length} références citées dans ce site. Les notes en italique disent pourquoi lire, ou de quoi se méfier.</p><div class="filtre"><label for="filtre">Filtrer</label><input id="filtre" type="search" data-filtre=".biblio li" autocomplete="off"><span role="group" aria-label="Genre">${[['article', 'Articles'], ['livre', 'Livres'], ['ancien', 'Textes anciens'], ['autre', 'Normes et données']].map(([k, t]) => `<button type="button" data-genre="${k}" aria-pressed="true">${t}</button>`).join('')}</span></div></header><ol class="biblio">${cles.map((k) => `<li id="${k}" class="c-${genreBib(BIB[k])}">${reference(k)}${CITES[k] ? `<span class="cite-dans">Cité dans ${CITES[k].map((s) => art(s, PAR_SLUG[s].titre)).join(', ')}</span>` : ''}</li>`).join('')}</ol></div>` });
+  corps: `<div class="large"><header class="page-tete"><h1>Bibliographie</h1><p class="chapo">${cles.length} références, citées dans les articles ou utiles pour aller plus loin. Les notes en italique disent pourquoi lire, ou de quoi se méfier.</p><div class="filtre"><label for="filtre">Filtrer</label><input id="filtre" type="search" data-filtre=".biblio li" autocomplete="off"><span role="group" aria-label="Genre">${[['article', 'Articles'], ['livre', 'Livres'], ['ancien', 'Textes anciens'], ['autre', 'Normes et données']].map(([k, t]) => `<button type="button" data-genre="${k}" aria-pressed="true">${t}</button>`).join('')}</span></div></header><ol class="biblio">${cles.map((k) => `<li id="${k}" class="c-${genreBib(BIB[k])}">${reference(k)}${CITES[k] ? `<span class="cite-dans">Cité dans ${CITES[k].map((s) => art(s, PAR_SLUG[s].titre)).join(', ')}</span>` : ''}</li>`).join('')}</ol></div>` });
 
 const parcours = YAML.parse(lire('donnees/parcours.yml'));
 page({ chemin: 'reperes/parcours.html', titre: 'Parcours de lecture', section: 'reperes', description: 'Huit chemins à travers l\'encyclopédie des rêves, selon ce que vous cherchez.',
@@ -339,10 +339,9 @@ fs.writeFileSync(path.join(RACINE, 'assets/style.css'), css);
 fs.writeFileSync(path.join(RACINE, 'assets/index-recherche.json'), JSON.stringify(INDEX));
 fs.writeFileSync(path.join(RACINE, 'assets/js/donnees-accueil.js'), `export const SEGMENTS=${JSON.stringify(SEGMENTS)};export const DUREE=${DUREE};export const REVES=${JSON.stringify(histo.map((h) => h.map((c, i) => (i === 3 ? c : typoBrut(c)))))};`);
 fs.copyFileSync(path.join(ICI, 'nuit.mjs'), path.join(RACINE, 'assets/js/hypnogramme.js'));
-fs.writeFileSync(path.join(RACINE, 'sw.js'), lire('sw.js').replace('__VERSION__', version));
+fs.writeFileSync(path.join(RACINE, 'sw.js'), lire('sw.js').replace('__VERSION__', version).replace('__FICHIERS__', JSON.stringify([...['style.css', 'js/site.js', 'js/accueil.js', 'js/carnet.js'].map((f) => `assets/${f}?v=${version}`), ...['js/base.js', 'js/donnees-accueil.js', 'polices/old-standard.woff2', 'polices/literata.woff2', 'polices/literata-italique.woff2', 'polices/archivo.woff2', 'index-recherche.json'].map((f) => `assets/${f}`)])));
 fs.writeFileSync(path.join(RACINE, 'manifest.webmanifest'), JSON.stringify({ name: 'Rêves', short_name: 'Rêves', description: 'Encyclopédie critique des rêves et carnet privé.', lang: 'fr', start_url: './index.html', scope: './', display: 'minimal-ui', background_color: '#16161d', theme_color: '#16161d', icons: [{ src: 'assets/icone.svg', sizes: 'any', type: 'image/svg+xml' }, { src: 'assets/icone-512.png', sizes: '512x512', type: 'image/png' }] }, null, 1));
 fs.writeFileSync(path.join(RACINE, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
 fs.writeFileSync(path.join(RACINE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${PLAN.map((u) => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(RACINE, '.nojekyll'), '');
-const inutiles = Object.keys(BIB).filter((k) => !cles.includes(k));
-console.log(`${PLAN.length} pages, ${INDEX.length} entrées d'index, ${cles.length} références affichées, ${inutiles.length} non citées : ${inutiles.join(' ')}`);
+console.log(`${PLAN.length} pages, ${INDEX.length} entrées d'index, ${cles.length} références affichées`);

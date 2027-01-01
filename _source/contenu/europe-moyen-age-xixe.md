@@ -6,6 +6,7 @@ chapo: Entre Augustin et Freud, quinze siècles où le rêve passe des moines au
 bref:
   - [E, "Le Moyen Âge hérite de classements antiques et réserve les rêves vrais à quelques autorités."]
   - [E, "La science des rêves existe avant Freud : Maury, Hervey de Saint-Denys, Calkins ont observé, compté, expérimenté."]
+  - [D, "On dormait autrefois en deux fois : attesté en Europe, mais pas universel."]
   - [D, "Les trois songes de Descartes, en 1619, ne nous sont connus que par un biographe."]
 lire: [freud, monotheismes, dormeur-et-monde, reve-lucide]
 ---
@@ -14,6 +15,12 @@ lire: [freud, monotheismes, dormeur-et-monde, reve-lucide]
 Charlemagne, dans la *Chanson de Roland*, rêve d'ours et de léopards avant le désastre. Les rêves royaux abondent dans les chroniques, ceux des paysans restent muets. À partir du XIIe siècle, le verrou saute peu à peu : le rêve se démocratise, entre dans les fabliaux, et fournit aux poètes un cadre commode. *Le Roman de la Rose* s'ouvre sur un songe de mai dont l'auteur assure qu'il n'a rien de menteur.
 
 Les clercs, eux, s'appuient sur Macrobe et rangent les rêves entre le ciel et le ventre. Steven Kruger a montré que le Moyen Âge tenait surtout à cet entre-deux : un rêve ordinaire n'est ni tout à fait vrai ni tout à fait faux [@kruger1992].
+
+## Entre deux sommeils
+
+L'historien Roger Ekirch a retrouvé, dans des centaines de textes européens d'avant l'éclairage urbain, la mention d'un « premier sommeil » et d'un second, séparés par une heure ou plus de veille tranquille. On priait, on parlait, on repensait à ses rêves. Selon lui, cette pause donnait aux songes une place que le sommeil d'un seul tenant leur a retirée [@ekirch2005].
+
+La découverte a été prise pour une loi de nature, et l'on a conclu que nos nuits continues étaient une anomalie. Une équipe a alors mesuré le sommeil de trois sociétés sans électricité, en Tanzanie, en Namibie et en Bolivie. On n'y dort pas en deux fois [@yetish2015]. Les auteurs proposent une réponse qui sauve les deux observations : la nuit coupée en deux serait née des longs hivers du Nord, et non de notre espèce.
 
 ## Les combattants de la nuit
 

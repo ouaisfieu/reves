@@ -33,6 +33,8 @@ MILD signifie *mnemonic induction of lucid dreams* : c'est une mémoire de l'int
 
 Une fois lucide, les rêveurs expérimentés conseillent de rester calme, de regarder ses mains, de frotter ses paumes ou de toucher un objet. Ces conseils reposent surtout sur la pratique.
 
+**L'entrée directe**, que les manuels anglophones appellent WILD, consiste à passer de la veille au rêve sans perdre le fil, en regardant se former les images de l'[[endormissement|endormissement]] [@laberge1990]. Elle se tente plutôt après un réveil nocturne. Elle est plus difficile, plus rare dans les études, et fait souvent traverser des sensations de paralysie ou de présence qu'il vaut mieux connaître d'avance.
+
 **Les tests de réalité** : tenter d'enfoncer un doigt dans sa paume, respirer en se pinçant le nez, relire deux fois une phrase. Ils servent à confirmer un soupçon. Faits mécaniquement, ils ne provoquent rien.
 
 ## La galantamine

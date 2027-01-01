@@ -45,6 +45,12 @@ Dans la nuit du 23 au 24 juillet 1895, Freud rêve qu'il examine une patiente en
 
 **L'universalité des symboles.** Aucune étude n'a montré qu'un objet avait, d'une personne à l'autre, une signification cachée constante.
 
+## Les héritiers
+
+En France, la lecture de Freud a pris deux tours durables. Jacques Lacan rapproche le travail du rêve des figures du langage : la condensation serait une métaphore, le déplacement une métonymie, et l'on écoute un rêve à la lettre, comme un texte [@lacan1966]. Le philosophe Paul Ricœur place Freud aux côtés de Marx et de Nietzsche, parmi ceux qui soupçonnent la conscience de ne pas dire le vrai sur elle-même. Il voit dans la psychanalyse un langage mêlé, qui parle à la fois de forces et de sens [@ricoeur1965].
+
+Ces relectures ont beaucoup compté pour la clinique et pour les lettres. Elles ne répondent pas aux objections qui précèdent, et ne le prétendent pas toujours : elles déplacent Freud du côté de l'interprétation des textes, où l'on ne demande pas une expérience, mais une lecture qui tienne.
+
 ## Ce que Freud a déplacé
 
 Avant lui, les [[cles-des-songes|clés des songes]] demandaient : que va-t-il m'arriver ? Les physiologistes répondaient : rien, c'est de la digestion. Freud pose une question différente : qu'est-ce que cela dit de moi ? Ce déplacement a survécu à la théorie. La plupart de ceux qui racontent aujourd'hui un rêve à un ami se placent, sans le savoir, sur ce terrain.

@@ -611,7 +611,7 @@
    "et al."
   ],
   "annee": "2021",
-  "titre": "How our dreams changed during the COVID‐19 pandemic: Effects and correlates of dream recall frequency‐a multinational study on 19,355 adults",
+  "titre": "How our dreams changed during the COVID-19 pandemic: Effects and correlates of dream recall frequency-a multinational study on 19,355 adults",
   "revue": "Nature and Science of Sleep",
   "vol": "13",
   "pages": "1573–1591",
@@ -1207,6 +1207,7 @@
   "type": "article"
  },
  "yetish2015": {
+  "type": "article",
   "auteurs": [
    "Yetish G.",
    "Kaplan H.",
@@ -1214,12 +1215,12 @@
    "et al."
   ],
   "annee": "2015",
-  "titre": "Natural sleep and its seasonal variations in three pre-industrial societies",
+  "titre": "Natural Sleep and Its Seasonal Variations in Three Pre-industrial Societies",
   "revue": "Current Biology",
   "vol": "25",
   "pages": "2862–2868",
   "doi": "10.1016/j.cub.2015.09.046",
-  "type": "article"
+  "pmc": "PMC4720388"
  },
  "ekirch2001": {
   "doi": "10.1086/ahr/106.2.343",
@@ -1997,7 +1998,7 @@
    "et al."
   ],
   "annee": "2013",
-  "titre": "Nightmares: Prevalence among the Finnish general adult population and war veterans during 1972‐2007",
+  "titre": "Nightmares: Prevalence among the Finnish general adult population and war veterans during 1972-2007",
   "revue": "Sleep",
   "vol": "36",
   "pages": "1041–1050",
@@ -2184,7 +2185,7 @@
    "Siclari F."
   ],
   "annee": "2024",
-  "titre": "Shared EEG correlates between non‐REM parasomnia experiences and dreams",
+  "titre": "Shared EEG correlates between non-REM parasomnia experiences and dreams",
   "revue": "Nature Communications",
   "vol": "15",
   "pages": "3906",
@@ -3801,9 +3802,9 @@
  "castelnovo2021": {
   "type": "article",
   "auteurs": [
-   "Castelnovo",
-   "Loddo",
-   "Provini",
+   "Castelnovo A.",
+   "Loddo G.",
+   "Provini F.",
    "et al."
   ],
   "annee": "2021",
@@ -3859,9 +3860,9 @@
  "sandman2017": {
   "type": "article",
   "auteurs": [
-   "Sandman",
-   "Valli",
-   "Kronholm",
+   "Sandman N.",
+   "Valli K.",
+   "Kronholm E.",
    "et al."
   ],
   "annee": "2017",
@@ -3934,9 +3935,9 @@
  "dodet2015": {
   "type": "article",
   "auteurs": [
-   "Dodet",
-   "Chavez",
-   "Leu‐Semenescu",
+   "Dodet P.",
+   "Chavez M.",
+   "Leu-Semenescu S.",
    "et al."
   ],
   "annee": "2015",
@@ -3957,5 +3958,23 @@
   "vol": "46",
   "pages": "179–373",
   "doi": "10.2307/1005761"
+ },
+ "lacan1966": {
+  "type": "livre",
+  "auteurs": [
+   "Lacan J."
+  ],
+  "annee": "1966",
+  "titre": "Écrits",
+  "edition": "Seuil"
+ },
+ "ricoeur1965": {
+  "type": "livre",
+  "auteurs": [
+   "Ricœur P."
+  ],
+  "annee": "1965",
+  "titre": "De l'interprétation. Essai sur Freud",
+  "edition": "Seuil"
  }
 }

@@ -72,17 +72,17 @@ html:not(.js) .actions{display:none}
 @media(max-width:44rem){.tete{flex-wrap:wrap;gap:.2rem 1rem;padding-bottom:.3rem}.menu{order:3;width:100%;justify-content:space-between;gap:.5rem}.b-cherche span{display:none}}
 
 /* La nuit en bandeau */
-.bande{position:relative;display:flex;border-block:1px solid var(--trait);font:500 .86rem/1.15 var(--ui);font-stretch:80%}
-.bande svg{position:absolute;inset:.45rem 0 auto;width:100%;height:1.25rem;pointer-events:none;z-index:1}
+.bande{--b:var(--bord);position:relative;display:flex;padding-inline:var(--b);border-block:1px solid var(--trait);font:500 .86rem/1.15 var(--ui);font-stretch:80%}
+.bande svg{position:absolute;top:.45rem;left:var(--b);width:calc(100% - 2*var(--b));height:1.25rem;pointer-events:none;z-index:1}
 .bande path{fill:none;stroke:var(--trait-2);stroke-width:1;vector-effect:non-scaling-stroke}
 .bande a{position:relative;flex:1 1 0;min-width:0;padding:2rem .3rem .55rem .6rem;text-decoration:none;border-left:1px solid var(--trait);display:flex;flex-direction:column;gap:.1rem}
-.bande a:first-of-type{border-left:0;padding-left:var(--bord);flex-basis:calc(var(--bord) - .6rem)}
+.bande a:first-of-type{border-left:0;padding-left:0}
 .bande em{font-style:normal;color:var(--encre-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bande a:hover,.bande a[aria-current]{background:color-mix(in srgb,var(--teinte) 13%,transparent)}
 .bande a[aria-current] span{color:var(--teinte);font-weight:700}
 .bande a[aria-current] em,.bande a:hover em{color:var(--encre)}
-.bande i{position:absolute;top:0;height:2rem;width:2px;margin-left:-1px;background:var(--teinte);pointer-events:none;z-index:2}
-@media(max-width:60rem){.bande em{display:none}.bande a{padding:1.9rem 0 .45rem;align-items:center}.bande a:first-of-type{padding-left:0;flex-basis:0}.bande a+a{border-left:1px solid var(--trait)}}
+.bande i{position:absolute;left:calc(var(--b) + (100% - 2*var(--b))*var(--x));top:0;height:2rem;width:2px;margin-left:-1px;background:var(--teinte);pointer-events:none;z-index:2}
+@media(max-width:60rem){.bande{--b:0px}.bande em{display:none}.bande a{padding:1.9rem 0 .45rem;align-items:center}.bande a+a{border-left:1px solid var(--trait)}}
 
 /* Mise en page */
 .large{padding-inline:var(--bord)}
@@ -178,7 +178,7 @@ thead th{font-weight:600;border-bottom:1px solid var(--trait-2);vertical-align:b
 .fig-source{font:400 .9rem/1.45 var(--ui);color:var(--encre-2);margin-top:1rem}
 .fig-donnees{margin-top:1rem;font-size:.95rem}.fig-donnees summary,details summary{cursor:pointer;font:500 .95rem/1.4 var(--ui);padding:.3rem 0}
 .legende{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem;margin-bottom:.9rem;font-size:.95rem;line-height:1.4}
-.legende li{display:flex;align-items:center;gap:.45rem;margin:0}
+.legende li{display:flex;align-items:center;gap:.45rem;margin:0!important}
 .cle{width:.8rem;height:.8rem;border-radius:2px;flex:none}
 .c-plein{background:var(--serie-1)}.c-clair{background:var(--serie-1c)}.c-vide{background:none;box-shadow:inset 0 0 0 1px var(--trait-2)}
 .s1{background:var(--serie-1)}.s2{background:var(--serie-2)}
@@ -219,8 +219,9 @@ thead th{font-weight:600;border-bottom:1px solid var(--trait-2);vertical-align:b
 .pions-158{grid-template-columns:repeat(auto-fill,1rem)}.pions-158 i{height:1rem}
 .points{display:grid;gap:.1rem}
 .points-l,.points-axe{display:grid;grid-template-columns:minmax(6rem,12.5rem) 1fr;gap:1rem;align-items:center;min-height:2rem;font-size:1rem;line-height:1.2}
-.points-p{position:relative;height:100%;min-height:1.6rem;margin-right:1rem;background:repeating-linear-gradient(90deg,var(--trait) 0 1px,transparent 1px 25%);border-right:1px solid var(--trait)}
+.points-p{position:relative;height:100%;min-height:1.6rem;margin-right:1.3rem;background:repeating-linear-gradient(90deg,var(--trait) 0 1px,transparent 1px 25%);border-right:1px solid var(--trait)}
 .points-axe .points-p{background:none;border:0}.points-axe em{position:absolute;transform:translateX(-50%);font-style:normal;font-size:.86rem;color:var(--encre-2);white-space:nowrap}
+.pt.egal.rond{width:1.25rem;height:1.25rem;margin:-.625rem 0 0 -.625rem}
 .lien{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--trait-2)}
 .pt{position:absolute;top:50%;width:.8rem;height:.8rem;margin:-.4rem 0 0 -.4rem;box-shadow:0 0 0 2px var(--papier)}
 .courbe{display:grid;grid-template-columns:3.2rem 1fr;padding:.6rem 1.6rem 2rem 0}
@@ -231,14 +232,14 @@ thead th{font-weight:600;border-bottom:1px solid var(--trait-2);vertical-align:b
 .point{position:absolute;width:.7rem;height:.7rem;margin:-.35rem;border-radius:50%;background:var(--serie-1);box-shadow:0 0 0 2px var(--papier)}
 .point b{position:absolute;right:.9rem;bottom:.35rem;font:600 1rem/1 var(--ui);white-space:nowrap}
 .courbe-x{position:absolute;inset:100% 0 auto}.courbe-x span{position:absolute;top:.4rem;transform:translateX(-50%);font-size:.88rem;color:var(--encre-2);white-space:nowrap}
-.hypno{display:grid;grid-template-columns:4.9rem 1fr;padding-bottom:1.9rem;font-family:var(--ui)}
+.hypno{display:grid;grid-template-columns:4.9rem 1fr;padding:0 .9rem 1.9rem 0;font-family:var(--ui)}
 .hypno-y{position:relative;height:13rem;font-size:.9rem;line-height:1;color:var(--encre-2)}
 .hypno-y span{position:absolute;transform:translateY(-50%)}.hypno-y span:nth-child(1){top:4.5%}.hypno-y span:nth-child(2){top:27.3%}.hypno-y span:nth-child(3){top:50%}.hypno-y span:nth-child(4){top:72.7%}.hypno-y span:nth-child(5){top:95.5%}
 .hypno-c{position:relative;height:13rem}.hypno-c>svg{width:100%;height:100%;display:block;overflow:visible}
 .hypno-t{fill:none;stroke:var(--encre);stroke-width:1.5;vector-effect:non-scaling-stroke}
 .hypno-p{stroke:var(--serie-2);stroke-width:7;vector-effect:non-scaling-stroke}
 .hypno-x span{position:absolute;top:calc(100% + .35rem);transform:translateX(-50%);font-size:.88rem;color:var(--encre-2);white-space:nowrap}
-@media(max-width:34rem){.chimie td span{display:block}.chimie th,.chimie td{padding-right:.5rem}.chimie td .pastille{margin-inline:0!important}.hypno{grid-template-columns:4.3rem 1fr;padding-right:.8rem}.hypno-x span:nth-child(even){display:none}.barre-l{grid-template-columns:6.5rem 1fr}.points-l,.points-axe{grid-template-columns:6.5rem 1fr}}
+@media(max-width:34rem){.empile-b .petit{font-size:0}.chimie td span{display:block}.chimie th,.chimie td{padding-right:.5rem}.chimie td .pastille{margin-inline:0!important}.hypno{grid-template-columns:4.3rem 1fr;padding-right:.8rem}.hypno-x span:nth-child(even){display:none}.barre-l{grid-template-columns:6.5rem 1fr}.points-l,.points-axe{grid-template-columns:6.5rem 1fr}}
 .trace-l{display:grid;gap:0 1rem;align-items:center;border-top:1px solid var(--trait);padding:.5rem 0}
 .trace-l strong{font-weight:600;margin-right:.6rem}.trace-l span{color:var(--encre-2);font-size:.95rem}
 .trace-l svg{width:100%;height:3.6rem}.trace-l path{fill:none;stroke:var(--encre);stroke-width:1.1;vector-effect:non-scaling-stroke}

@@ -125,5 +125,5 @@
   }
 
   /* Lecture hors connexion */
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register(`${racine}sw.js`, { scope: racine || './' }).catch(() => {});
+  if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register(`${racine}sw.js`, { scope: racine || './' }).catch(() => {});
 })();

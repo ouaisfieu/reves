@@ -55,3 +55,7 @@ elce2026 | Plus de trois mille récits analysés par un modèle de langage.
 samson2023 | Des chasseurs-cueilleurs dans un domaine rempli d'étudiants.
 kerr2014 | La première étude quotidienne des rêves de fin de vie.
 foulkes1999 | La thèse la plus dérangeante sur les rêves des enfants.
+ekirch2005 | Le premier sommeil et le second. Une enquête d'archives passionnante, à lire avec l'article de Yetish et ses collègues.
+yetish2015 | La réponse de trois sociétés sans électricité : on n'y dort pas en deux fois.
+ricoeur1965 | Exigeant. La meilleure discussion philosophique de ce que Freud fait quand il interprète.
+lacan1966 | Pour lecteurs avertis. Le texte sur la lettre et l'inconscient (1957) traite directement du travail du rêve.
