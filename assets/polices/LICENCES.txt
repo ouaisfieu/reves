@@ -1,0 +1,8 @@
+Polices sous licence SIL Open Font License 1.1 (https://openfontlicense.org)
+
+Old Standard TT : Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)
+Literata : Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)
+Archivo : Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+
+Literata et Archivo ont été réduites aux caractères et aux graisses utilisés par ce site.
+Le texte intégral de la licence figure dans OFL.txt.

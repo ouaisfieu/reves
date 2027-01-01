@@ -1,0 +1,17 @@
+{
+  "name": "reves-site",
+  "private": true,
+  "type": "module",
+  "description": "Générateur du site Rêves",
+  "scripts": {
+    "build": "node build.mjs",
+    "verifier": "node verifier.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "6.0.2",
+    "@fontsource-variable/literata": "6.0.3",
+    "@fontsource/old-standard-tt": "6.0.2",
+    "markdown-it": "15.3.0",
+    "yaml": "2.9.1"
+  }
+}

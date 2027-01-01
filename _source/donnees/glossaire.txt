@@ -1,0 +1,118 @@
+Acétylcholine | Messager chimique du cerveau, abondant à l'éveil et en sommeil paradoxal, rare en sommeil lent profond. | sommeil-paradoxal
+Activation-synthèse | Théorie de Hobson et McCarley (1977) : le cortex met en récit une activation venue du tronc cérébral. | hobson-solms
+Alpha (rythme) | Ondes de 8 à 12 hertz, typiques de l'éveil détendu, yeux fermés. | architecture-du-sommeil
+Amplification | Chez Jung, rapprochement d'une image de rêve avec les mythes et symboles où elle apparaît. | jung
+Amygdale | Petite structure profonde du cerveau, très impliquée dans la peur et l'importance émotionnelle. Très active en sommeil paradoxal. | sommeil-paradoxal
+Analyse de contenu | Codage de récits de rêves en catégories comptables (personnages, lieux, interactions). | methodes
+Archétype | Chez Jung, disposition innée à produire certaines images. Hypothèse sans support biologique identifié. | jung
+Association libre | Méthode de Freud : dire tout ce qui vient à l'esprit à propos d'un élément du rêve. | freud
+Atonie musculaire | Perte presque complète du tonus des muscles pendant le sommeil paradoxal. | sommeil-paradoxal
+Barnum (effet) | Tendance à se reconnaître dans une description vague et flatteuse, valable pour presque tous. | cles-des-songes
+Cataplexie | Perte brusque de tonus musculaire déclenchée par une émotion, caractéristique d'une forme de narcolepsie. | autres-nuits
+Catathrénie | Gémissement prolongé à l'expiration pendant le sommeil. Bénin le plus souvent. | autres-nuits
+Cauchemar | Rêve pénible, précis, bien remémoré, qui réveille souvent. | cauchemars
+Censure | Chez Freud, instance qui déguise les désirs inacceptables pour les laisser passer dans le rêve. | freud
+Compensation | Chez Jung, fonction du rêve qui rééquilibrerait l'attitude consciente. Non confirmée par les études de contenu. | jung
+Complexe K | Grande onde isolée du stade N2, spontanée ou déclenchée par un bruit. | architecture-du-sommeil
+Condensation | Fusion de plusieurs idées ou personnes en une seule image. | freud
+Consolidation | Stabilisation d'un souvenir après l'apprentissage, favorisée par le sommeil. | memoire
+Contenu latent, contenu manifeste | Chez Freud, les pensées cachées du rêve, et le rêve tel qu'on le raconte. | freud
+Continuité (hypothèse de) | Idée que le contenu des rêves prolonge les préoccupations et relations de l'éveil. | continuite
+Corrélation | Deux choses varient ensemble. Cela ne dit pas laquelle cause l'autre, ni même si l'une cause l'autre. | methodes
+Cortex préfrontal | Partie avant du cerveau, liée à la planification et au jugement. En partie peu active en sommeil paradoxal. | bizarrerie
+Décalage onirique | Retour supposé d'un événement dans les rêves cinq à sept jours après. Non confirmé par une étude récente. | continuite
+Déplacement | Chez Freud, glissement de l'accent affectif vers un détail anodin. | freud
+Désapprentissage | Hypothèse de Crick et Mitchison : le sommeil paradoxal effacerait des associations parasites. | memoire
+Donnée autorapportée | Information fournie par la personne sur elle-même. Précieuse, sujette à l'oubli et au désir de bien répondre. | probleme-du-recit
+Dopamine | Messager chimique lié à la motivation et au mouvement. Son rôle dans le rêve est discuté. | hobson-solms
+Dormio | Dispositif du MIT qui détecte l'endormissement et prononce un mot pour orienter les images. | endormissement
+DreamBank | Collection en ligne de plus de vingt mille récits de rêves, université de Californie à Santa Cruz. | methodes
+DREAM (base) | Base internationale réunissant enregistrements cérébraux et récits de rêves. | methodes
+EEG (électroencéphalogramme) | Enregistrement de l'activité électrique du cerveau à la surface du crâne. | methodes
+Élaboration secondaire | Chez Freud, remise en ordre du rêve au moment du réveil. | freud
+EMG (électromyogramme) | Enregistrement de l'activité musculaire, sous le menton pour l'étude du sommeil. | methodes
+EOG (électro-oculogramme) | Enregistrement des mouvements des yeux. | methodes
+Essai contrôlé | Étude où l'on compare un groupe traité à un groupe qui ne l'est pas, avec tirage au sort. | methodes
+Faux éveil | Rêve dans lequel on rêve que l'on se réveille. | reve-lucide
+Fuseau de sommeil | Bouffée d'ondes rapides (11 à 16 hertz) d'une à deux secondes, signature du stade N2. | architecture-du-sommeil
+GABA | Principal messager inhibiteur du cerveau. Participe à la paralysie du sommeil paradoxal. | paralysie-du-sommeil
+Galantamine | Médicament de la maladie d'Alzheimer qui favorise les rêves lucides dans un essai. Effets indésirables réels. | induire-un-reve-lucide
+Gamma (rythme) | Ondes rapides, au-delà de 30 hertz. À la surface du crâne, souvent contaminées par les muscles. | reve-lucide
+Hallucination hypnagogique | Image, son ou sensation à l'endormissement, pris un instant pour réels. | endormissement
+Hippocampe | Structure essentielle à la mémoire des épisodes. Ses neurones rejouent des trajets pendant le sommeil. | memoire
+Homéostasie synaptique | Hypothèse selon laquelle le sommeil affaiblit globalement les connexions renforcées dans la journée. | memoire
+Horloge interne | Système biologique d'environ vingt-quatre heures qui règle entre autres le moment du sommeil paradoxal. | architecture-du-sommeil
+Hypnagogique | Propre à l'endormissement. Mot forgé par Alfred Maury. | endormissement
+Hypnogramme | Graphique montrant la succession des stades de sommeil au cours d'une nuit. | architecture-du-sommeil
+Hypnopompique | Propre au réveil. | endormissement
+Hypocrétine (orexine) | Molécule de l'éveil, déficiente dans la forme principale de narcolepsie. | autres-nuits
+Incorporation | Présence, dans un rêve, d'un élément extérieur ou d'un souvenir identifiable. | dormeur-et-monde
+Incubation (antique) | Sommeil rituel dans un sanctuaire pour recevoir un rêve. | grece-rome
+Incubation ciblée | Technique qui souffle un thème au dormeur à l'endormissement. | incubation-publicite-neurodroits
+Inconscient collectif | Chez Jung, couche psychique commune à l'humanité. Hypothèse non vérifiée. | jung
+Inertie du sommeil | Engourdissement de l'esprit après un réveil brutal, surtout depuis le sommeil profond. | architecture-du-sommeil
+IRMf | Imagerie qui suit l'oxygénation du sang, reflet indirect de l'activité cérébrale. | methodes
+IRT | Voir Répétition d'images mentales. | traiter-les-cauchemars
+Istikhâra | Prière musulmane de consultation avant une décision, parfois suivie de l'attente d'un rêve. | monotheismes
+Lucidité | Conscience de rêver, pendant le rêve. Distincte du contrôle. | reve-lucide
+Mélatonine | Hormone de la nuit, qui règle l'horloge interne. | agir-ses-reves
+Mentation de sommeil | Toute activité mentale pendant le sommeil, même sans scène ni image. | quest-ce-quun-reve
+Méta-analyse | Synthèse statistique de plusieurs études sur la même question. Vaut ce que valent les études. | methodes
+MILD | Technique d'induction du rêve lucide fondée sur une intention répétée au moment de se rendormir. | induire-un-reve-lucide
+Myoclonie hypnique | Sursaut à l'endormissement. Banal. | endormissement
+N1, N2, N3 | Les trois stades du sommeil lent, du plus léger au plus profond. | architecture-du-sommeil
+Narcolepsie | Maladie de l'éveil : somnolence irrésistible, sommeil paradoxal trop précoce, rêves intenses. | autres-nuits
+Neurodroits | Droits proposés pour protéger l'activité cérébrale et la vie mentale. | incubation-publicite-neurodroits
+Noradrénaline | Messager de l'alerte et du stress. Presque absent en sommeil paradoxal. | emotions
+Ondes lentes | Grandes oscillations (moins de 4 hertz) du sommeil profond, reflet d'alternances d'activité et de silence des neurones. | architecture-du-sommeil
+Onirique | Relatif au rêve, du grec oneiros. | mots-du-reve
+Oniromancie | Divination par les rêves. | cles-des-songes
+Ondes PGO | Décharges qui vont du tronc cérébral au cortex visuel en sommeil paradoxal, décrites chez le chat. | sommeil-paradoxal
+Paradoxal (sommeil) | Stade où le cerveau est actif et le corps presque paralysé, avec mouvements oculaires rapides. | sommeil-paradoxal
+Paralysie du sommeil | Persistance de l'atonie à l'éveil, souvent accompagnée d'images effrayantes. Sans gravité. | paralysie-du-sommeil
+Parasomnie | Comportement ou expérience indésirable pendant le sommeil (somnambulisme, terreurs, cauchemars). | autres-nuits
+Plan préenregistré | Hypothèses et analyses déposées publiquement avant l'étude, pour éviter les ajustements après coup. | page:methode
+Polysomnographie | Enregistrement complet du sommeil : cerveau, yeux, muscles, respiration, cœur. | methodes
+Prazosine | Médicament de l'hypertension essayé contre les cauchemars traumatiques. Résultats contradictoires. | traiter-les-cauchemars
+Précuneus | Région postérieure interne du cerveau, liée à l'imagerie et au sentiment de soi. Partie de la « zone chaude ». | ou-nait-le-reve
+Pression de sommeil | Besoin de dormir qui s'accumule pendant l'éveil. | architecture-du-sommeil
+Protoconscience | Chez Hobson, modèle virtuel du monde entraîné par le sommeil paradoxal dès avant la naissance. | hobson-solms
+Publication (biais de) | Les résultats positifs paraissent plus que les négatifs, ce qui gonfle les effets connus. | page:methode
+Rappel (fréquence de) | Nombre de rêves dont une personne se souvient par semaine. | se-souvenir
+Réactivation ciblée | Diffusion, pendant le sommeil, d'un son associé à un apprentissage ou à un rêve. | dormeur-et-monde
+Rebond | Augmentation du sommeil paradoxal après privation ou arrêt d'une substance qui le réduisait. | substances
+Rejeu | Réactivation, pendant le sommeil ou le repos, de séquences de neurones actives à l'éveil. | memoire
+REM | Rapid eye movement, mouvements oculaires rapides : nom anglais du sommeil paradoxal. | mots-du-reve
+Répétition d'images mentales (IRT) | Traitement du cauchemar : en modifier le scénario et imaginer la nouvelle version chaque jour. | traiter-les-cauchemars
+Réplication | Nouvelle étude qui cherche à retrouver un résultat. | page:methode
+Réseau par défaut | Régions actives quand l'esprit vagabonde, se souvient ou imagine. Recoupe celles du rêve. | sans-fonction
+Restes diurnes | Traces de la journée écoulée dans le rêve. | continuite
+Rêve blanc | Certitude d'avoir rêvé sans pouvoir dire de quoi. | probleme-du-recit
+Rêve cathartique | Rêve où une émotion négative monte puis se résout. Notion proposée en 2025. | emotions
+Rêve épique | Rêve perçu comme interminable et épuisant. Phénomène mal connu. | autres-nuits
+Rêve prémonitoire | Rêve que l'on juge réalisé après coup. | telepathie-premonition
+Rêve récurrent | Rêve qui revient avec le même thème ou le même déroulement. | reves-typiques
+Rêve typique | Thème rapporté par un grand nombre de personnes dans des pays différents. | reves-typiques
+Réveil en série | Méthode qui interrompt un dormeur de nombreuses fois pour recueillir son expérience. | methodes
+Rêverie | Pensée vagabonde à l'état de veille. | quest-ce-quun-reve
+Saccade | Mouvement rapide des yeux. | sommeil-paradoxal
+Seconde moitié de nuit | Période la plus riche en sommeil paradoxal et en rêves longs. | architecture-du-sommeil
+Sérotonine | Messager chimique de l'éveil et de l'humeur, presque absent en sommeil paradoxal. | sommeil-paradoxal
+Simulation de menaces | Théorie de Revonsuo : le rêve entraînerait à reconnaître et éviter le danger. | simulations
+Somnambulisme | Éveil partiel depuis le sommeil profond, avec déambulation. | autres-nuits
+Somniloquie | Parler en dormant. | autres-nuits
+Songe | Ancien mot ordinaire du français pour rêve. | mots-du-reve
+Sous-produit | Trait apparu sans avoir été sélectionné pour lui-même. | sans-fonction
+SSILD | Technique d'induction du rêve lucide fondée sur l'attention aux sens. Aussi efficace que le MILD dans un essai. | induire-un-reve-lucide
+Surajustement | En apprentissage automatique, adhérence excessive aux exemples connus. Image utilisée par Erik Hoel. | simulations
+TCSP | Trouble du comportement en sommeil paradoxal : absence d'atonie, gestes correspondant aux rêves. | agir-ses-reves
+TEP | Tomographie par émission de positons : imagerie de la consommation de glucose ou du débit sanguin. | methodes
+Terreur nocturne | Éveil partiel avec cri et panique, sans souvenir précis. Fréquente chez l'enfant. | enfants
+Tests de réalité | Vérifications faites pour savoir si l'on rêve. Insuffisantes seules pour provoquer la lucidité. | induire-un-reve-lucide
+Tétris (effet) | Images d'une activité répétée à l'endormissement. | endormissement
+Thêta (rythme) | Ondes de 4 à 8 hertz, marquées dans l'hippocampe du rongeur en sommeil paradoxal. | sommeil-paradoxal
+Travail du rêve | Chez Freud, opérations qui transforment les pensées latentes en rêve manifeste. | freud
+Tronc cérébral | Partie basse du cerveau qui règle l'éveil, le sommeil paradoxal et l'atonie. | hobson-solms
+WBTB | Wake back to bed : se réveiller après cinq heures environ, puis se recoucher. Augmente les chances de rêve lucide. | induire-un-reve-lucide
+Yoga du rêve | Pratique bouddhiste tibétaine de la lucidité en rêve, à visée spirituelle. | inde-tibet-chine
+Zone chaude postérieure | Régions arrière du cortex où les ondes lentes diminuent quand le dormeur vit une expérience. | ou-nait-le-reve

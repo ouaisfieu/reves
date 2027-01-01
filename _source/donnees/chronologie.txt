@@ -1,0 +1,54 @@
+-2120 | vers 2120 av. J.-C. | Le rêve de Gudéa | Le souverain de Lagash fait graver le rêve où un dieu lui commande un temple. | mesopotamie-egypte | culture
+-1400 | vers 1400 av. J.-C. | La stèle du Sphinx | Thoutmosis IV raconte qu'un dieu lui a promis le trône en rêve. | mesopotamie-egypte | culture
+-1220 | vers 1220 av. J.-C. | Papyrus Chester Beatty III | Le plus ancien livre des rêves égyptien connu classe plus de deux cents songes en bons et mauvais. | mesopotamie-egypte | culture
+-650 | VIIe siècle av. J.-C. | Le livre des rêves assyrien | La bibliothèque d'Assourbanipal conserve une collection de présages oniriques. | mesopotamie-egypte | culture
+-480 | vers 480 av. J.-C. | Artabane et Xerxès | Hérodote prête à un conseiller l'idée que l'on rêve de ce qui occupe le jour. | grece-rome | idees
+-400 | vers 400 av. J.-C. | Du régime, livre IV | Un traité hippocratique lit dans les rêves l'état du corps. | grece-rome | science
+-350 | vers 350 av. J.-C. | Aristote | Trois traités : le rêve est un reste de sensation, la prémonition une coïncidence. | grece-rome | idees
+-300 | IVe-IIIe siècle av. J.-C. | Le papillon de Zhuangzi | Qui rêve de qui ? | inde-tibet-chine | idees
+150 | IIe siècle | Artémidore de Daldis | Cinq livres d'enquête sur l'interprétation, fondés sur l'identité du rêveur. | grece-rome | culture
+400 | vers 400 | Macrobe et Augustin | Un classement en cinq espèces, et une question sur la faute commise en rêve. | monotheismes | idees
+500 | VIe siècle | Talmud de Babylone | « Les rêves suivent la bouche. » | monotheismes | culture
+980 | Xe siècle | Akhawayni | Un médecin persan décrit la paralysie du sommeil comme un trouble du corps. | paralysie-du-sommeil | science
+1000 | vers l'an mil | Les grands traités arabes | L'interprétation des rêves devient une discipline savante en islam. | monotheismes | culture
+1191 | 1191 env. | Le journal de Myōe | Un moine japonais commence à noter ses rêves, et continue toute sa vie. | inde-tibet-chine | culture
+1525 | 1525 | Le déluge de Dürer | Le peintre représente un de ses rêves et l'accompagne d'un récit daté. | arts-litterature | culture
+1575 | 1575 | Les benandanti du Frioul | Des paysans qui combattent en rêve comparaissent devant l'Inquisition. | europe-moyen-age-xixe | culture
+1619 | 10 nov. 1619 | Les trois songes de Descartes | Un melon, un coup de tonnerre, un dictionnaire. | europe-moyen-age-xixe | idees
+1641 | 1641 | L'argument du rêve | Les Méditations demandent à quoi l'on reconnaît que l'on est éveillé. | philosophie | idees
+1781 | 1781 | Le Cauchemar de Füssli | Un démon assis sur une dormeuse : l'image la plus exacte d'une paralysie du sommeil. | paralysie-du-sommeil | culture
+1855 | 1855 | Aurélia et un concours | Nerval publie « Le Rêve est une seconde vie ». L'Académie des sciences morales met les rêves au concours. | arts-litterature | culture
+1861 | 1861 | Alfred Maury | Le Sommeil et les Rêves : auto-observation et stimulations. | europe-moyen-age-xixe | science
+1867 | 1867 | Hervey de Saint-Denys | Les Rêves et les moyens de les diriger paraît sans nom d'auteur. | europe-moyen-age-xixe | science
+1893 | 1893 | Mary Whiton Calkins | Première étude chiffrée des rêves, à partir de réveils nocturnes. | europe-moyen-age-xixe | science
+1899 | nov. 1899 | L'Interprétation du rêve | Freud publie sa thèse, datée de 1900 par l'éditeur. | freud | idees
+1913 | 1913 | « Lucid dream » | Frederik van Eeden installe l'expression. | reve-lucide | science
+1924 | 1924 | Manifeste du surréalisme | Le rêve devient un programme artistique. | arts-litterature | culture
+1929 | 1929 | L'EEG humain | Hans Berger publie les premiers enregistrements de l'activité électrique du cerveau humain. | architecture-du-sommeil | science
+1953 | 1953 | Les mouvements oculaires rapides | Aserinsky et Kleitman décrivent un stade jusque-là inconnu. | sommeil-paradoxal | science
+1957 | 1957 | Le cycle du sommeil | Dement et Kleitman décrivent l'alternance des stades et la lient aux récits. | architecture-du-sommeil | science
+1959 | 1959 | Le sommeil paradoxal | Jouvet et ses collègues décrivent un cerveau actif dans un corps sans tonus. | sommeil-paradoxal | science
+1962 | 1962 | Foulkes change la question | On rêve aussi en sommeil lent. | rever-hors-du-sommeil-paradoxal | science
+1966 | 1966 | Deux livres | La grille de Hall et Van de Castle ; Rêver sous le IIIe Reich de Charlotte Beradt. | contenu | science
+1975 | avril 1975 | Un signal depuis un rêve | Keith Hearne enregistre les mouvements d'yeux convenus d'Alan Worsley. | reve-lucide | science
+1977 | 1977 | Activation-synthèse | Hobson et McCarley contestent Freud à partir du tronc cérébral. | hobson-solms | science
+1981 | 1981 | LaBerge publie | Le rêve lucide est vérifié par signal oculaire à Stanford. | reve-lucide | science
+1983 | 1983 | Rêver pour oublier | Crick et Mitchison proposent l'hypothèse du désapprentissage. | memoire | science
+1986 | 1986 | Le TCSP | Schenck et Mahowald décrivent des patients qui agissent leurs rêves. | agir-ses-reves | science
+1994 | 1994 | Le rejeu chez le rat | Wilson et McNaughton observent des réactivations pendant le sommeil. | memoire | science
+1996 | 1996 | La carte du sommeil paradoxal | Maquet et ses collègues cartographient le cerveau par TEP. | sommeil-paradoxal | science
+2000 | 2000 | L'année des théories | Solms, Hobson, Nielsen et Revonsuo s'affrontent dans la même revue. | hobson-solms | science
+2001 | 2001 | La répétition d'images | Un essai auprès de 168 femmes montre l'efficacité de l'IRT. | traiter-les-cauchemars | science
+2013 | 2013 | Décoder des images de sommeil | L'équipe de Kyoto devine des catégories d'objets chez trois dormeurs. | decoder-les-reves | science
+2017 | 2017 | La zone chaude | Siclari et ses collègues localisent un corrélat du rêve à l'arrière du cerveau. | ou-nait-le-reve | science
+2018 | 2018 | La prazosine échoue | Un grand essai chez des vétérans ne trouve aucun effet sur les cauchemars. | traiter-les-cauchemars | science
+2019 | 2019 | Vingt-quatre centres, 1 280 patients | Le risque après un TCSP isolé est mesuré à grande échelle. | agir-ses-reves | science
+2020 | 2020 | Rêver confiné | La pandémie déclenche des dizaines d'études sur les rêves. | reves-collectifs | science
+2021 | fév. 2021 | Dialoguer avec un dormeur | Quatre laboratoires obtiennent des réponses de rêveurs lucides. | dialoguer-avec-un-dormeur | science
+2021.5 | juin 2021 | La lettre ouverte | Une quarantaine de chercheurs s'inquiètent de la publicité dans les rêves. | incubation-publicite-neurodroits | idees
+2021.9 | oct. 2021 | Le sommeil actif de la pieuvre, l'éclair de l'endormissement | Deux études très commentées, dont l'une attend encore sa réplication. | animaux | science
+2023 | août 2023 | Girardi contre Emotiv | La Cour suprême du Chili protège des données cérébrales. | incubation-publicite-neurodroits | idees
+2025 | 2025 | La base DREAM | Vingt jeux de données, 2 643 réveils, en accès ouvert. | methodes | science
+2025.5 | 2025 | N2 contre N1 | Une étude préenregistrée contredit la fenêtre créative de l'endormissement. | endormissement | science
+2025.9 | nov. 2025 | Recommandation de l'UNESCO | Premier cadre mondial pour l'éthique des neurotechnologies. | incubation-publicite-neurodroits | idees
+2026 | 2026 | Des énigmes rêvées | On peut faire rêver d'un problème. Le résoudre ainsi reste à démontrer. | dialoguer-avec-un-dormeur | science

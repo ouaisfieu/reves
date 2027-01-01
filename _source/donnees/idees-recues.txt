@@ -1,0 +1,28 @@
+On ne rêve que pendant le sommeil paradoxal. | faux | Environ la moitié des réveils en sommeil lent donnent un récit. Le sommeil paradoxal donne des rêves plus longs et plus fréquents, c'est tout. | rever-hors-du-sommeil-paradoxal | wong2025
+Certaines personnes ne rêvent jamais. | exagere | Presque toutes oublient. Parmi celles qui ne se souviennent de rien, certaines agissent pourtant des scènes en dormant. De rares lésions cérébrales semblent faire disparaître les rêves. | se-souvenir | herlin2015;solms2000
+Un rêve ne dure que quelques secondes. | faux | Le temps rêvé est proche du temps réel, comme le montrent des rêveurs lucides qui comptent en rêvant. | temps-sens-couleurs | erlacher2014
+On rêve en noir et blanc. | exagere | La grande majorité des gens rêvent en couleurs. Ceux qui ont grandi avec la télévision en noir et blanc déclarent plus souvent des rêves gris. | temps-sens-couleurs | murzyn2008
+Les aveugles de naissance ne rêvent pas. | faux | Ils rêvent sans images visuelles, avec davantage de sons, de contacts et d'odeurs. | corps-et-handicap | meaidi2014
+Si l'on meurt dans un rêve, on meurt pour de vrai. | faux | Beaucoup de gens ont rêvé leur mort et l'ont raconté au petit déjeuner. | reves-typiques |
+Il ne faut jamais réveiller un somnambule. | exagere | Le réveil n'est pas dangereux pour son cœur. Il peut provoquer de la confusion ou un geste brusque, d'où le conseil de le guider vers son lit. | autres-nuits |
+Le fromage donne des cauchemars. | debattu | Des personnes le disent, aucune expérience ne l'a établi. Un ventre douloureux, lui, perturbe le sommeil. | substances | nielsen2015;nielsen2025
+Être privé de rêves rend fou. | faux | Des traitements suppriment presque tout le sommeil paradoxal pendant des semaines sans provoquer de folie. Le manque de sommeil, en revanche, est nocif. | sommeil-paradoxal | siegel2023
+Les rêves prédisent l'avenir. | nonprouve | Avec des millions de rêves chaque nuit, les coïncidences sont inévitables, et la mémoire les embellit. | telepathie-premonition | watt2014
+Chaque symbole a une signification. | faux | Les dictionnaires se contredisent, et aucune étude n'a trouvé de code commun. Les associations sont personnelles. | cles-des-songes |
+Rêver qu'on perd ses dents annonce un deuil. | faux | Le thème est lié, modestement, à une tension des dents ou des gencives au réveil. | reves-typiques | rozen2018
+Les rêves sont surtout sexuels. | faux | Selon une grille classique, 12 % des rêves d'hommes et 4 % des rêves de femmes ont un contenu sexuel. | contenu | normesucsc
+Les rêves n'ont aucun sens, c'est du bruit. | exagere | Leur contenu suit les préoccupations et les relations du rêveur. Cela ne veut pas dire qu'ils cachent un message. | continuite | domhoff2008
+Les rêves servent à consolider la mémoire. | debattu | Le sommeil y aide. Pour le rêve, on a des associations, pas de preuve de cause. | memoire | hudachek2023
+On peut apprendre une langue en dormant. | faux | On peut renforcer légèrement ce que l'on a appris éveillé. On n'acquiert pas de contenu complexe. | memoire | hu2020
+On ne peut pas lire dans un rêve. | exagere | Le texte y est instable et la lecture rare. Des rêveurs disent pourtant y parvenir. | temps-sens-couleurs |
+Tous les visages rêvés ont été vus dans la réalité. | nonprouve | La phrase circule partout sans source. Personne n'a le moyen de la vérifier. | contenu |
+Le rêve lucide est dangereux. | debattu | Pas en soi. Les techniques qui coupent la nuit coûtent du sommeil, et la prudence s'impose en cas de trouble psychotique ou dissociatif. | reve-lucide | vallat2019;soffer2020
+Le rêve lucide a une signature à 40 hertz. | faux | Le signal vient probablement de petits mouvements des yeux. | reve-lucide | baird2019;demirel2025
+Mendeleïev a vu le tableau périodique en rêve. | nonprouve | Ses brouillons montrent un long travail. L'anecdote vient d'un tiers, bien plus tard. | decouvertes-en-reve | gordin2004
+Les Senoi contrôlaient leurs rêves et vivaient sans violence. | faux | Le mythe est né d'un article de Kilton Stewart. Les ethnologues sur place n'ont rien observé de tel. | reves-collectifs | domhoff1985
+La paralysie du sommeil est un signe de folie ou de possession. | faux | C'est la paralysie normale du sommeil paradoxal, décalée de quelques instants. | paralysie-du-sommeil | sharpless2011
+On sait déjà enregistrer les rêves en vidéo. | faux | On sait deviner, mieux que le hasard, quelques catégories d'objets chez quelques personnes. | decoder-les-reves | horikawa2013
+Les animaux rêvent. | debattu | Presque tous les mammifères ont du sommeil paradoxal et certains rejouent des trajets. Leur expérience reste inaccessible. | animaux | manger2021
+Les femmes enceintes font plus de cauchemars. | debattu | Les études avec groupe témoin se contredisent, et l'une trouve l'inverse au premier trimestre. | ages-de-la-vie | grossesse2025;lara2013
+Faire des cauchemars annonce la démence. | debattu | Une association existe dans certains groupes d'âge, avec une grande incertitude. Ce n'est pas un pronostic individuel. | cauchemars | otaiku2022;cosmic2026
+On n'y peut rien, aux cauchemars. | faux | Une méthode simple, modifier le scénario et le répéter éveillé, fait baisser leur fréquence chez beaucoup de gens. | traiter-les-cauchemars | casement2012;morgenthaler2018
